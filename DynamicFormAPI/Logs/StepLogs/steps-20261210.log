@@ -1,0 +1,889 @@
+2026-12-10 06:44:17.674 +05:30 [INF] Dynamic Form API application started.
+2026-12-10 06:44:18.139 +05:30 [INF] Now listening on: https://localhost:7054
+2026-12-10 06:44:18.143 +05:30 [INF] Now listening on: http://localhost:5024
+2026-12-10 06:44:18.541 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-10 06:44:18.542 +05:30 [INF] Hosting environment: Development
+2026-12-10 06:44:18.544 +05:30 [INF] Content root path: C:\Users\Lenovo\Desktop\TechMahindraAssessment\DynamicFormAPI
+2026-12-10 06:45:13.651 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/swagger/index.html - null null
+2026-12-10 06:45:14.610 +05:30 [INF] HTTP GET /swagger/index.html responded 304 in 242.1759 ms
+2026-12-10 06:45:14.645 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/swagger/index.html - 304 null null 1028.684ms
+2026-12-10 06:45:14.698 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/swagger/swagger-ui.css - null null
+2026-12-10 06:45:14.700 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-10 06:45:14.698 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/swagger/swagger-ui-bundle.js - null null
+2026-12-10 06:45:14.730 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/swagger/index.js - null null
+2026-12-10 06:45:14.769 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/_framework/aspnetcore-browser-refresh.js - 200 14933 application/javascript; charset=utf-8 69.9017ms
+2026-12-10 06:45:14.700 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/swagger/index.css - null null
+2026-12-10 06:45:14.702 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/swagger/swagger-ui-standalone-preset.js - null null
+2026-12-10 06:45:14.783 +05:30 [INF] HTTP GET /swagger/index.js responded 304 in 2.5202 ms
+2026-12-10 06:45:14.791 +05:30 [INF] HTTP GET /swagger/swagger-ui.css responded 304 in 51.2510 ms
+2026-12-10 06:45:14.795 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/_vs/browserLink - null null
+2026-12-10 06:45:14.819 +05:30 [INF] HTTP GET /swagger/index.css responded 304 in 0.4208 ms
+2026-12-10 06:45:14.832 +05:30 [INF] HTTP GET /swagger/swagger-ui-bundle.js responded 304 in 59.1458 ms
+2026-12-10 06:45:14.836 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/swagger/index.js - 304 null null 105.2358ms
+2026-12-10 06:45:14.857 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/swagger/swagger-ui-bundle.js - 304 null null 159.7136ms
+2026-12-10 06:45:14.840 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/swagger/swagger-ui.css - 304 null null 143.1474ms
+2026-12-10 06:45:14.852 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/swagger/index.css - 304 null null 153.8837ms
+2026-12-10 06:45:14.836 +05:30 [INF] HTTP GET /swagger/swagger-ui-standalone-preset.js responded 304 in 7.4517 ms
+2026-12-10 06:45:14.895 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/swagger/swagger-ui-standalone-preset.js - 304 null null 193.1378ms
+2026-12-10 06:45:14.956 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/_vs/browserLink - 200 null text/javascript; charset=UTF-8 160.5363ms
+2026-12-10 06:45:15.091 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/swagger/v1/swagger.json - null null
+2026-12-10 06:45:15.101 +05:30 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 6.3799 ms
+2026-12-10 06:45:15.104 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 12.6549ms
+2026-12-10 06:45:28.402 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - null null
+2026-12-10 06:45:28.451 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 06:45:28.576 +05:30 [INF] Route matched with {action = "GetForm", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetForm(System.String) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 06:45:28.655 +05:30 [INF] Executing OkObjectResult, writing value of type 'DynamicFormAPI.Models.FormDefinition'.
+2026-12-10 06:45:28.717 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI) in 125.3297ms
+2026-12-10 06:45:28.723 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 06:45:28.727 +05:30 [INF] HTTP GET /api/forms/employee-onboarding responded 200 in 299.0769 ms
+2026-12-10 06:45:28.735 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - 200 null application/json; charset=utf-8 334.0154ms
+2026-12-10 06:47:32.364 +05:30 [INF] Dynamic Form API application started.
+2026-12-10 06:47:32.899 +05:30 [INF] Now listening on: https://localhost:7054
+2026-12-10 06:47:32.903 +05:30 [INF] Now listening on: http://localhost:5024
+2026-12-10 06:47:33.259 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-10 06:47:33.261 +05:30 [INF] Hosting environment: Development
+2026-12-10 06:47:33.262 +05:30 [INF] Content root path: C:\Users\Lenovo\Desktop\TechMahindraAssessment\DynamicFormAPI
+2026-12-10 06:47:34.810 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/swagger/index.html - null null
+2026-12-10 06:47:35.240 +05:30 [INF] HTTP GET /swagger/index.html responded 304 in 195.6383 ms
+2026-12-10 06:47:35.279 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/swagger/index.html - 304 null null 483.1056ms
+2026-12-10 06:47:35.311 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/swagger/index.css - null null
+2026-12-10 06:47:35.335 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-10 06:47:35.336 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/swagger/index.js - null null
+2026-12-10 06:47:35.311 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/swagger/swagger-ui.css - null null
+2026-12-10 06:47:35.373 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/_framework/aspnetcore-browser-refresh.js - 200 14933 application/javascript; charset=utf-8 37.7049ms
+2026-12-10 06:47:35.336 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/swagger/swagger-ui-standalone-preset.js - null null
+2026-12-10 06:47:35.337 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/swagger/swagger-ui-bundle.js - null null
+2026-12-10 06:47:35.380 +05:30 [INF] HTTP GET /swagger/index.js responded 304 in 2.6497 ms
+2026-12-10 06:47:35.384 +05:30 [INF] HTTP GET /swagger/index.css responded 304 in 36.7631 ms
+2026-12-10 06:47:35.395 +05:30 [INF] HTTP GET /swagger/swagger-ui.css responded 304 in 2.9822 ms
+2026-12-10 06:47:35.402 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/_vs/browserLink - null null
+2026-12-10 06:47:35.413 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/swagger/index.js - 304 null null 76.3408ms
+2026-12-10 06:47:35.417 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/swagger/index.css - 304 null null 106.8672ms
+2026-12-10 06:47:35.423 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/swagger/swagger-ui.css - 304 null null 112.5991ms
+2026-12-10 06:47:35.409 +05:30 [INF] HTTP GET /swagger/swagger-ui-standalone-preset.js responded 304 in 2.6590 ms
+2026-12-10 06:47:35.429 +05:30 [INF] HTTP GET /swagger/swagger-ui-bundle.js responded 304 in 18.9677 ms
+2026-12-10 06:47:35.448 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/swagger/swagger-ui-standalone-preset.js - 304 null null 113.0314ms
+2026-12-10 06:47:35.453 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/swagger/swagger-ui-bundle.js - 304 null null 116.8163ms
+2026-12-10 06:47:35.475 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/_vs/browserLink - 200 null text/javascript; charset=UTF-8 72.8258ms
+2026-12-10 06:47:35.600 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/swagger/v1/swagger.json - null null
+2026-12-10 06:47:35.607 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/swagger/favicon-32x32.png - null null
+2026-12-10 06:47:35.614 +05:30 [INF] HTTP GET /swagger/favicon-32x32.png responded 304 in 0.7207 ms
+2026-12-10 06:47:35.618 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/swagger/favicon-32x32.png - 304 null null 10.9615ms
+2026-12-10 06:47:35.621 +05:30 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 13.5870 ms
+2026-12-10 06:47:35.631 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 30.9738ms
+2026-12-10 06:47:50.387 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - null null
+2026-12-10 06:47:50.458 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 06:47:50.618 +05:30 [INF] Route matched with {action = "GetForm", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetForm(System.String) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 06:47:50.717 +05:30 [INF] GetForm started for FormId: employee-onboarding
+2026-12-10 06:47:50.726 +05:30 [INF] Form retrieved successfully. FormId: employee-onboarding
+2026-12-10 06:47:50.769 +05:30 [INF] Executing OkObjectResult, writing value of type 'DynamicFormAPI.Models.FormDefinition'.
+2026-12-10 06:47:50.873 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI) in 226.8158ms
+2026-12-10 06:47:50.882 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 06:47:50.889 +05:30 [INF] HTTP GET /api/forms/employee-onboarding responded 200 in 449.9689 ms
+2026-12-10 06:47:50.900 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - 200 null application/json; charset=utf-8 513.48ms
+2026-12-10 06:49:45.939 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboardin12 - null null
+2026-12-10 06:49:45.956 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 06:49:45.962 +05:30 [INF] Route matched with {action = "GetForm", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetForm(System.String) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 06:49:45.980 +05:30 [INF] GetForm started for FormId: employee-onboardin12
+2026-12-10 06:49:46.034 +05:30 [INF] Executing NotFoundObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-10 06:49:46.052 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI) in 79.9274ms
+2026-12-10 06:49:46.060 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 06:49:46.065 +05:30 [INF] HTTP GET /api/forms/employee-onboardin12 responded 404 in 110.2574 ms
+2026-12-10 06:49:46.075 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboardin12 - 404 null application/json; charset=utf-8 135.6991ms
+2026-12-10 06:52:39.606 +05:30 [INF] Dynamic Form API application started.
+2026-12-10 06:52:40.029 +05:30 [INF] Now listening on: https://localhost:7054
+2026-12-10 06:52:40.035 +05:30 [INF] Now listening on: http://localhost:5024
+2026-12-10 06:52:40.657 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-10 06:52:40.671 +05:30 [INF] Hosting environment: Development
+2026-12-10 06:52:40.679 +05:30 [INF] Content root path: C:\Users\Lenovo\Desktop\TechMahindraAssessment\DynamicFormAPI
+2026-12-10 06:53:30.866 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/api/forms/onboradinf23 - null null
+2026-12-10 06:53:31.053 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 06:53:31.177 +05:30 [INF] Route matched with {action = "GetForm", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetForm(System.String) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 06:53:31.236 +05:30 [INF] GetForm started for FormId: onboradinf23
+2026-12-10 06:53:31.262 +05:30 [INF] Executing NotFoundObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-10 06:53:31.290 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI) in 98.4292ms
+2026-12-10 06:53:31.294 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 06:53:31.303 +05:30 [INF] HTTP GET /api/forms/onboradinf23 responded 404 in 285.5970 ms
+2026-12-10 06:53:31.315 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/api/forms/onboradinf23 - 404 null application/json; charset=utf-8 488.0052ms
+2026-12-10 06:55:14.251 +05:30 [INF] Dynamic Form API application started.
+2026-12-10 06:55:15.077 +05:30 [INF] Now listening on: https://localhost:7054
+2026-12-10 06:55:15.082 +05:30 [INF] Now listening on: http://localhost:5024
+2026-12-10 06:55:15.660 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-10 06:55:15.663 +05:30 [INF] Hosting environment: Development
+2026-12-10 06:55:15.676 +05:30 [INF] Content root path: C:\Users\Lenovo\Desktop\TechMahindraAssessment\DynamicFormAPI
+2026-12-10 06:55:19.180 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/swagger/index.html - null null
+2026-12-10 06:55:19.721 +05:30 [INF] HTTP GET /swagger/index.html responded 304 in 221.5229 ms
+2026-12-10 06:55:19.756 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/swagger/index.html - 304 null null 627.5609ms
+2026-12-10 06:55:19.781 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/swagger/swagger-ui.css - null null
+2026-12-10 06:55:19.784 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/swagger/swagger-ui-bundle.js - null null
+2026-12-10 06:55:19.787 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-10 06:55:19.781 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/swagger/index.css - null null
+2026-12-10 06:55:19.788 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/swagger/swagger-ui-standalone-preset.js - null null
+2026-12-10 06:55:19.791 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/swagger/index.js - null null
+2026-12-10 06:55:19.840 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/_framework/aspnetcore-browser-refresh.js - 200 14933 application/javascript; charset=utf-8 54.4614ms
+2026-12-10 06:55:19.844 +05:30 [INF] HTTP GET /swagger/swagger-ui.css responded 304 in 43.6155 ms
+2026-12-10 06:55:19.867 +05:30 [INF] HTTP GET /swagger/index.css responded 304 in 0.3231 ms
+2026-12-10 06:55:19.875 +05:30 [INF] HTTP GET /swagger/swagger-ui-bundle.js responded 304 in 51.8525 ms
+2026-12-10 06:55:19.879 +05:30 [INF] HTTP GET /swagger/swagger-ui-standalone-preset.js responded 304 in 4.4155 ms
+2026-12-10 06:55:19.882 +05:30 [INF] HTTP GET /swagger/index.js responded 304 in 0.8355 ms
+2026-12-10 06:55:19.891 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/_vs/browserLink - null null
+2026-12-10 06:55:19.895 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/swagger/swagger-ui.css - 304 null null 114.7733ms
+2026-12-10 06:55:19.898 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/swagger/index.css - 304 null null 118.036ms
+2026-12-10 06:55:19.902 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/swagger/swagger-ui-bundle.js - 304 null null 117.7783ms
+2026-12-10 06:55:19.908 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/swagger/swagger-ui-standalone-preset.js - 304 null null 119.926ms
+2026-12-10 06:55:19.911 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/swagger/index.js - 304 null null 119.5047ms
+2026-12-10 06:55:19.965 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/_vs/browserLink - 200 null text/javascript; charset=UTF-8 73.7803ms
+2026-12-10 06:55:20.040 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/swagger/v1/swagger.json - null null
+2026-12-10 06:55:20.046 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/swagger/favicon-32x32.png - null null
+2026-12-10 06:55:20.051 +05:30 [INF] HTTP GET /swagger/favicon-32x32.png responded 304 in 0.3567 ms
+2026-12-10 06:55:20.054 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/swagger/favicon-32x32.png - 304 null null 8.4664ms
+2026-12-10 06:55:20.054 +05:30 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 9.8348 ms
+2026-12-10 06:55:20.066 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 26.4252ms
+2026-12-10 06:56:00.463 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions - application/json 120
+2026-12-10 06:56:00.503 +05:30 [INF] CORS policy execution failed.
+2026-12-10 06:56:00.512 +05:30 [INF] Request origin http://localhost:5024 does not have permission to access the resource.
+2026-12-10 06:56:00.539 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitForm (DynamicFormAPI)'
+2026-12-10 06:56:00.689 +05:30 [INF] Route matched with {action = "SubmitForm", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SubmitForm(System.String, DynamicFormAPI.DTOs.CreateSubmissionRequest) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 06:56:00.857 +05:30 [INF] Form submission started. FormId: employee-onboarding
+2026-12-10 06:56:00.866 +05:30 [INF] Starting submission processing for FormId: employee-onboarding
+2026-12-10 06:56:00.871 +05:30 [INF] Form definition retrieved. FormId: employee-onboarding
+2026-12-10 06:56:00.892 +05:30 [INF] Submission validation failed. FormId: employee-onboarding, ErrorCount: 7
+2026-12-10 06:56:00.898 +05:30 [INF] Form submission validation failed. FormId: employee-onboarding, ErrorCount: 7
+2026-12-10 06:56:00.929 +05:30 [INF] Executing BadRequestObjectResult, writing value of type '<>f__AnonymousType1`2[[System.Boolean, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.Dictionary`2[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-10 06:56:00.974 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.SubmitForm (DynamicFormAPI) in 261.9777ms
+2026-12-10 06:56:00.979 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitForm (DynamicFormAPI)'
+2026-12-10 06:56:00.984 +05:30 [INF] HTTP POST /api/forms/employee-onboarding/submissions responded 400 in 497.9633 ms
+2026-12-10 06:56:00.991 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions - 400 null application/json; charset=utf-8 529.0488ms
+2026-12-10 06:57:10.355 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions - application/json 195
+2026-12-10 06:57:10.375 +05:30 [INF] CORS policy execution failed.
+2026-12-10 06:57:10.380 +05:30 [INF] Request origin http://localhost:5024 does not have permission to access the resource.
+2026-12-10 06:57:10.389 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitForm (DynamicFormAPI)'
+2026-12-10 06:57:10.398 +05:30 [INF] Route matched with {action = "SubmitForm", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SubmitForm(System.String, DynamicFormAPI.DTOs.CreateSubmissionRequest) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 06:57:10.430 +05:30 [INF] Form submission started. FormId: employee-onboarding
+2026-12-10 06:57:10.434 +05:30 [INF] Starting submission processing for FormId: employee-onboarding
+2026-12-10 06:57:10.440 +05:30 [INF] Form definition retrieved. FormId: employee-onboarding
+2026-12-10 06:57:10.461 +05:30 [INF] Submission validation successful. FormId: employee-onboarding
+2026-12-10 06:57:11.448 +05:30 [INF] Submission saved successfully. SubmissionId: "4028eb91-7783-4e6c-b372-b91584ad6c71"
+2026-12-10 06:57:11.459 +05:30 [INF] Form submitted successfully. FormId: employee-onboarding, SubmissionId: "4028eb91-7783-4e6c-b372-b91584ad6c71"
+2026-12-10 06:57:11.475 +05:30 [INF] Executing ObjectResult, writing value of type 'DynamicFormAPI.DTOs.SubmissionResponseDto'.
+2026-12-10 06:57:11.514 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.SubmitForm (DynamicFormAPI) in 1103.5373ms
+2026-12-10 06:57:11.524 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitForm (DynamicFormAPI)'
+2026-12-10 06:57:11.540 +05:30 [INF] HTTP POST /api/forms/employee-onboarding/submissions responded 201 in 1166.6334 ms
+2026-12-10 06:57:11.555 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions - 201 null application/json; charset=utf-8 1199.9013ms
+2026-12-10 07:00:13.170 +05:30 [INF] Dynamic Form API application started.
+2026-12-10 07:00:13.805 +05:30 [INF] Now listening on: https://localhost:7054
+2026-12-10 07:00:13.816 +05:30 [INF] Now listening on: http://localhost:5024
+2026-12-10 07:00:14.510 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-10 07:00:14.511 +05:30 [INF] Hosting environment: Development
+2026-12-10 07:00:14.513 +05:30 [INF] Content root path: C:\Users\Lenovo\Desktop\TechMahindraAssessment\DynamicFormAPI
+2026-12-10 07:01:01.568 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions - application/json 195
+2026-12-10 07:01:01.807 +05:30 [INF] CORS policy execution failed.
+2026-12-10 07:01:01.813 +05:30 [INF] Request origin http://localhost:5024 does not have permission to access the resource.
+2026-12-10 07:01:01.835 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitForm (DynamicFormAPI)'
+2026-12-10 07:01:01.979 +05:30 [INF] Route matched with {action = "SubmitForm", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SubmitForm(System.String, DynamicFormAPI.DTOs.CreateSubmissionRequest) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 07:01:02.278 +05:30 [INF] Form submission started. FormId: employee-onboarding
+2026-12-10 07:01:02.289 +05:30 [INF] Starting submission processing for FormId: employee-onboarding
+2026-12-10 07:01:02.297 +05:30 [INF] Form definition retrieved. FormId: employee-onboarding
+2026-12-10 07:01:02.331 +05:30 [INF] Submission validation successful. FormId: employee-onboarding
+2026-12-10 07:01:02.365 +05:30 [INF] Starting database insert. SubmissionId: "e4eee26d-dcea-4fff-a8f7-812684bd65cd"
+2026-12-10 07:01:03.058 +05:30 [INF] Database connection opened for insert. SubmissionId: "e4eee26d-dcea-4fff-a8f7-812684bd65cd"
+2026-12-10 07:01:03.252 +05:30 [INF] Database insert completed successfully. SubmissionId: "e4eee26d-dcea-4fff-a8f7-812684bd65cd"
+2026-12-10 07:01:03.285 +05:30 [INF] Submission saved successfully. SubmissionId: "e4eee26d-dcea-4fff-a8f7-812684bd65cd"
+2026-12-10 07:01:03.291 +05:30 [INF] Form submitted successfully. FormId: employee-onboarding, SubmissionId: "e4eee26d-dcea-4fff-a8f7-812684bd65cd"
+2026-12-10 07:01:03.320 +05:30 [INF] Executing ObjectResult, writing value of type 'DynamicFormAPI.DTOs.SubmissionResponseDto'.
+2026-12-10 07:01:03.373 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.SubmitForm (DynamicFormAPI) in 1371.5336ms
+2026-12-10 07:01:03.382 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitForm (DynamicFormAPI)'
+2026-12-10 07:01:03.397 +05:30 [INF] HTTP POST /api/forms/employee-onboarding/submissions responded 201 in 1621.1117 ms
+2026-12-10 07:01:03.419 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions - 201 null application/json; charset=utf-8 1904.883ms
+2026-12-10 07:05:58.851 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - null null
+2026-12-10 07:05:58.867 +05:30 [INF] CORS policy execution successful.
+2026-12-10 07:05:58.869 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 07:05:58.883 +05:30 [INF] Route matched with {action = "GetForm", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetForm(System.String) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 07:05:58.890 +05:30 [INF] GetForm started for FormId: employee-onboarding
+2026-12-10 07:05:58.893 +05:30 [INF] Form retrieved successfully. FormId: employee-onboarding
+2026-12-10 07:05:58.896 +05:30 [INF] Executing OkObjectResult, writing value of type 'DynamicFormAPI.Models.FormDefinition'.
+2026-12-10 07:05:58.924 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI) in 37.0025ms
+2026-12-10 07:05:58.927 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 07:05:58.929 +05:30 [INF] HTTP GET /api/forms/employee-onboarding responded 200 in 71.4984 ms
+2026-12-10 07:05:58.932 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - 200 null application/json; charset=utf-8 81.7304ms
+2026-12-10 07:06:10.696 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - null null
+2026-12-10 07:06:10.730 +05:30 [INF] CORS policy execution successful.
+2026-12-10 07:06:10.733 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 07:06:10.737 +05:30 [INF] Route matched with {action = "GetForm", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetForm(System.String) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 07:06:10.755 +05:30 [INF] GetForm started for FormId: employee-onboarding
+2026-12-10 07:06:10.757 +05:30 [INF] Form retrieved successfully. FormId: employee-onboarding
+2026-12-10 07:06:10.759 +05:30 [INF] Executing OkObjectResult, writing value of type 'DynamicFormAPI.Models.FormDefinition'.
+2026-12-10 07:06:10.762 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI) in 20.201ms
+2026-12-10 07:06:10.765 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 07:06:10.767 +05:30 [INF] HTTP GET /api/forms/employee-onboarding responded 200 in 37.4471 ms
+2026-12-10 07:06:10.771 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - 200 null application/json; charset=utf-8 75.7655ms
+2026-12-10 07:06:27.341 +05:30 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5024/api/forms/employee-onboarding/submissions - null null
+2026-12-10 07:06:27.358 +05:30 [INF] CORS policy execution successful.
+2026-12-10 07:06:27.371 +05:30 [INF] HTTP OPTIONS /api/forms/employee-onboarding/submissions responded 204 in 12.4207 ms
+2026-12-10 07:06:27.380 +05:30 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5024/api/forms/employee-onboarding/submissions - 204 null null 39.2345ms
+2026-12-10 07:06:27.401 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions - application/json 146
+2026-12-10 07:06:27.426 +05:30 [INF] CORS policy execution successful.
+2026-12-10 07:06:27.436 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitForm (DynamicFormAPI)'
+2026-12-10 07:06:27.442 +05:30 [INF] Route matched with {action = "SubmitForm", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SubmitForm(System.String, DynamicFormAPI.DTOs.CreateSubmissionRequest) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 07:06:27.465 +05:30 [INF] Form submission started. FormId: employee-onboarding
+2026-12-10 07:06:27.471 +05:30 [INF] Starting submission processing for FormId: employee-onboarding
+2026-12-10 07:06:27.476 +05:30 [INF] Form definition retrieved. FormId: employee-onboarding
+2026-12-10 07:06:27.483 +05:30 [INF] Submission validation successful. FormId: employee-onboarding
+2026-12-10 07:06:27.491 +05:30 [INF] Starting database insert. SubmissionId: "6966a3b3-7775-4887-8cfd-c31f2af2c154"
+2026-12-10 07:06:27.529 +05:30 [INF] Database connection opened for insert. SubmissionId: "6966a3b3-7775-4887-8cfd-c31f2af2c154"
+2026-12-10 07:06:27.547 +05:30 [INF] Database insert completed successfully. SubmissionId: "6966a3b3-7775-4887-8cfd-c31f2af2c154"
+2026-12-10 07:06:27.551 +05:30 [INF] Submission saved successfully. SubmissionId: "6966a3b3-7775-4887-8cfd-c31f2af2c154"
+2026-12-10 07:06:27.556 +05:30 [INF] Form submitted successfully. FormId: employee-onboarding, SubmissionId: "6966a3b3-7775-4887-8cfd-c31f2af2c154"
+2026-12-10 07:06:27.560 +05:30 [INF] Executing ObjectResult, writing value of type 'DynamicFormAPI.DTOs.SubmissionResponseDto'.
+2026-12-10 07:06:27.566 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.SubmitForm (DynamicFormAPI) in 109.2232ms
+2026-12-10 07:06:27.573 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitForm (DynamicFormAPI)'
+2026-12-10 07:06:27.577 +05:30 [INF] HTTP POST /api/forms/employee-onboarding/submissions responded 201 in 151.0225 ms
+2026-12-10 07:06:27.584 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions - 201 null application/json; charset=utf-8 182.7461ms
+2026-12-10 07:11:36.089 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - null null
+2026-12-10 07:11:36.098 +05:30 [INF] CORS policy execution successful.
+2026-12-10 07:11:36.100 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 07:11:36.103 +05:30 [INF] Route matched with {action = "GetForm", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetForm(System.String) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 07:11:36.108 +05:30 [INF] GetForm started for FormId: employee-onboarding
+2026-12-10 07:11:36.116 +05:30 [INF] Form retrieved successfully. FormId: employee-onboarding
+2026-12-10 07:11:36.118 +05:30 [INF] Executing OkObjectResult, writing value of type 'DynamicFormAPI.Models.FormDefinition'.
+2026-12-10 07:11:36.122 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI) in 14.754ms
+2026-12-10 07:11:36.131 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 07:11:36.133 +05:30 [INF] HTTP GET /api/forms/employee-onboarding responded 200 in 35.2166 ms
+2026-12-10 07:11:36.143 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - 200 null application/json; charset=utf-8 54.2439ms
+2026-12-10 07:11:37.282 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - null null
+2026-12-10 07:11:37.288 +05:30 [INF] CORS policy execution successful.
+2026-12-10 07:11:37.289 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 07:11:37.291 +05:30 [INF] Route matched with {action = "GetForm", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetForm(System.String) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 07:11:37.317 +05:30 [INF] GetForm started for FormId: employee-onboarding
+2026-12-10 07:11:37.332 +05:30 [INF] Form retrieved successfully. FormId: employee-onboarding
+2026-12-10 07:11:37.336 +05:30 [INF] Executing OkObjectResult, writing value of type 'DynamicFormAPI.Models.FormDefinition'.
+2026-12-10 07:11:37.344 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI) in 29.0767ms
+2026-12-10 07:11:37.349 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 07:11:37.353 +05:30 [INF] HTTP GET /api/forms/employee-onboarding responded 200 in 65.5575 ms
+2026-12-10 07:11:37.359 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - 200 null application/json; charset=utf-8 77.2986ms
+2026-12-10 07:11:42.467 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - null null
+2026-12-10 07:11:42.481 +05:30 [INF] CORS policy execution successful.
+2026-12-10 07:11:42.488 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 07:11:42.493 +05:30 [INF] Route matched with {action = "GetForm", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetForm(System.String) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 07:11:42.501 +05:30 [INF] GetForm started for FormId: employee-onboarding
+2026-12-10 07:11:42.505 +05:30 [INF] Form retrieved successfully. FormId: employee-onboarding
+2026-12-10 07:11:42.510 +05:30 [INF] Executing OkObjectResult, writing value of type 'DynamicFormAPI.Models.FormDefinition'.
+2026-12-10 07:11:42.515 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI) in 14.5563ms
+2026-12-10 07:11:42.522 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 07:11:42.528 +05:30 [INF] HTTP GET /api/forms/employee-onboarding responded 200 in 47.1600 ms
+2026-12-10 07:11:42.537 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - 200 null application/json; charset=utf-8 69.9983ms
+2026-12-10 07:12:03.304 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions/upload - multipart/form-data; boundary=----WebKitFormBoundary7TBMReAnviYXVR0Q 94788
+2026-12-10 07:12:03.318 +05:30 [INF] CORS policy execution successful.
+2026-12-10 07:12:03.322 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitFormWithFiles (DynamicFormAPI)'
+2026-12-10 07:12:03.370 +05:30 [INF] Route matched with {action = "SubmitFormWithFiles", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SubmitFormWithFiles(System.String, DynamicFormAPI.DTOs.SubmissionFormData) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 07:12:03.542 +05:30 [INF] File submission started. FormId: employee-onboarding
+2026-12-10 07:12:03.552 +05:30 [INF] Files received for submission. FormId: employee-onboarding, FileCount: 1
+2026-12-10 07:12:03.569 +05:30 [INF] Starting file submission processing. FormId: employee-onboarding
+2026-12-10 07:12:03.577 +05:30 [INF] Received 1 uploaded files. FormId: employee-onboarding
+2026-12-10 07:12:03.619 +05:30 [INF] File saved successfully. FieldName: profilePhoto, FormId: employee-onboarding
+2026-12-10 07:12:03.667 +05:30 [INF] Starting database insert. SubmissionId: "508bc17f-7e26-4bbc-9130-f60a84fedac9"
+2026-12-10 07:12:03.694 +05:30 [INF] Database connection opened for insert. SubmissionId: "508bc17f-7e26-4bbc-9130-f60a84fedac9"
+2026-12-10 07:12:03.708 +05:30 [INF] Database insert completed successfully. SubmissionId: "508bc17f-7e26-4bbc-9130-f60a84fedac9"
+2026-12-10 07:12:03.712 +05:30 [INF] File submission saved successfully. SubmissionId: "508bc17f-7e26-4bbc-9130-f60a84fedac9"
+2026-12-10 07:12:03.717 +05:30 [INF] File submission completed successfully. FormId: employee-onboarding, SubmissionId: "508bc17f-7e26-4bbc-9130-f60a84fedac9"
+2026-12-10 07:12:03.724 +05:30 [INF] Executing ObjectResult, writing value of type 'DynamicFormAPI.DTOs.SubmissionResponseDto'.
+2026-12-10 07:12:03.731 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.SubmitFormWithFiles (DynamicFormAPI) in 351.3302ms
+2026-12-10 07:12:03.739 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitFormWithFiles (DynamicFormAPI)'
+2026-12-10 07:12:03.745 +05:30 [INF] HTTP POST /api/forms/employee-onboarding/submissions/upload responded 201 in 426.2679 ms
+2026-12-10 07:12:03.759 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions/upload - 201 null application/json; charset=utf-8 454.7723ms
+2026-12-10 07:13:55.810 +05:30 [INF] Dynamic Form API application started.
+2026-12-10 07:13:56.728 +05:30 [INF] Now listening on: https://localhost:7054
+2026-12-10 07:13:56.739 +05:30 [INF] Now listening on: http://localhost:5024
+2026-12-10 07:13:57.488 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-10 07:13:57.493 +05:30 [INF] Hosting environment: Development
+2026-12-10 07:13:57.497 +05:30 [INF] Content root path: C:\Users\Lenovo\Desktop\TechMahindraAssessment\DynamicFormAPI
+2026-12-10 07:17:51.050 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - null null
+2026-12-10 07:17:51.122 +05:30 [INF] CORS policy execution successful.
+2026-12-10 07:17:51.130 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 07:17:51.173 +05:30 [INF] Route matched with {action = "GetForm", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetForm(System.String) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 07:17:51.346 +05:30 [INF] GetForm started for FormId: employee-onboarding
+2026-12-10 07:17:51.392 +05:30 [INF] Form retrieved successfully. FormId: employee-onboarding
+2026-12-10 07:17:51.416 +05:30 [INF] Executing OkObjectResult, writing value of type 'DynamicFormAPI.Models.FormDefinition'.
+2026-12-10 07:17:51.456 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI) in 272.9118ms
+2026-12-10 07:17:51.460 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 07:17:51.466 +05:30 [INF] HTTP GET /api/forms/employee-onboarding responded 200 in 357.2619 ms
+2026-12-10 07:17:51.474 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - 200 null application/json; charset=utf-8 440.1133ms
+2026-12-10 07:17:57.395 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - null null
+2026-12-10 07:17:57.402 +05:30 [INF] CORS policy execution successful.
+2026-12-10 07:17:57.404 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 07:17:57.412 +05:30 [INF] Route matched with {action = "GetForm", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetForm(System.String) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 07:17:57.416 +05:30 [INF] GetForm started for FormId: employee-onboarding
+2026-12-10 07:17:57.419 +05:30 [INF] Form retrieved successfully. FormId: employee-onboarding
+2026-12-10 07:17:57.421 +05:30 [INF] Executing OkObjectResult, writing value of type 'DynamicFormAPI.Models.FormDefinition'.
+2026-12-10 07:17:57.427 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI) in 11.8112ms
+2026-12-10 07:17:57.429 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 07:17:57.430 +05:30 [INF] HTTP GET /api/forms/employee-onboarding responded 200 in 30.3052 ms
+2026-12-10 07:17:57.434 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - 200 null application/json; charset=utf-8 38.4751ms
+2026-12-10 07:18:19.252 +05:30 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5024/api/forms/employee-onboarding/submissions - null null
+2026-12-10 07:18:19.274 +05:30 [INF] CORS policy execution successful.
+2026-12-10 07:18:19.287 +05:30 [INF] HTTP OPTIONS /api/forms/employee-onboarding/submissions responded 204 in 14.7244 ms
+2026-12-10 07:18:19.299 +05:30 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5024/api/forms/employee-onboarding/submissions - 204 null null 47.5307ms
+2026-12-10 07:18:19.324 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions - application/json 163
+2026-12-10 07:18:19.344 +05:30 [INF] CORS policy execution successful.
+2026-12-10 07:18:19.350 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitForm (DynamicFormAPI)'
+2026-12-10 07:18:19.387 +05:30 [INF] Route matched with {action = "SubmitForm", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SubmitForm(System.String, DynamicFormAPI.DTOs.CreateSubmissionRequest) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 07:18:19.617 +05:30 [INF] Form submission started. FormId: employee-onboarding
+2026-12-10 07:18:19.632 +05:30 [INF] Starting submission processing for FormId: employee-onboarding
+2026-12-10 07:18:19.639 +05:30 [INF] Form definition retrieved. FormId: employee-onboarding
+2026-12-10 07:18:19.680 +05:30 [INF] Submission validation successful. FormId: employee-onboarding
+2026-12-10 07:18:19.713 +05:30 [INF] Starting database insert. SubmissionId: "aa8ae595-b46d-4a9c-967f-418d88c92d2a"
+2026-12-10 07:18:20.484 +05:30 [INF] Database connection opened for insert. SubmissionId: "aa8ae595-b46d-4a9c-967f-418d88c92d2a"
+2026-12-10 07:18:20.627 +05:30 [INF] Database insert completed successfully. SubmissionId: "aa8ae595-b46d-4a9c-967f-418d88c92d2a"
+2026-12-10 07:18:20.651 +05:30 [INF] Submission saved successfully. SubmissionId: "aa8ae595-b46d-4a9c-967f-418d88c92d2a"
+2026-12-10 07:18:20.658 +05:30 [INF] Form submitted successfully. FormId: employee-onboarding, SubmissionId: "aa8ae595-b46d-4a9c-967f-418d88c92d2a"
+2026-12-10 07:18:20.668 +05:30 [INF] Executing ObjectResult, writing value of type 'DynamicFormAPI.DTOs.SubmissionResponseDto'.
+2026-12-10 07:18:20.693 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.SubmitForm (DynamicFormAPI) in 1295.3945ms
+2026-12-10 07:18:20.699 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitForm (DynamicFormAPI)'
+2026-12-10 07:18:20.709 +05:30 [INF] HTTP POST /api/forms/employee-onboarding/submissions responded 201 in 1364.4997 ms
+2026-12-10 07:18:20.720 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions - 201 null application/json; charset=utf-8 1396.4014ms
+2026-12-10 07:32:50.032 +05:30 [INF] Dynamic Form API application started.
+2026-12-10 07:32:50.418 +05:30 [INF] Now listening on: https://localhost:7054
+2026-12-10 07:32:50.423 +05:30 [INF] Now listening on: http://localhost:5024
+2026-12-10 07:32:51.307 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-10 07:32:51.316 +05:30 [INF] Hosting environment: Development
+2026-12-10 07:32:51.323 +05:30 [INF] Content root path: C:\Users\Lenovo\Desktop\TechMahindraAssessment\DynamicFormAPI
+2026-12-10 07:33:08.197 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - null null
+2026-12-10 07:33:08.439 +05:30 [INF] CORS policy execution successful.
+2026-12-10 07:33:08.455 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 07:33:08.550 +05:30 [INF] Route matched with {action = "GetForm", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetForm(System.String) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 07:33:08.621 +05:30 [INF] GetForm started for FormId: employee-onboarding
+2026-12-10 07:33:08.628 +05:30 [INF] Form retrieved successfully. FormId: employee-onboarding
+2026-12-10 07:33:08.659 +05:30 [INF] Executing OkObjectResult, writing value of type 'DynamicFormAPI.Models.FormDefinition'.
+2026-12-10 07:33:08.800 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI) in 226.2507ms
+2026-12-10 07:33:08.810 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 07:33:08.825 +05:30 [INF] HTTP GET /api/forms/employee-onboarding responded 200 in 407.7789 ms
+2026-12-10 07:33:08.849 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - 200 null application/json; charset=utf-8 707.1154ms
+2026-12-10 07:33:22.232 +05:30 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5024/api/forms/employee-onboarding/submissions - null null
+2026-12-10 07:33:22.253 +05:30 [INF] CORS policy execution successful.
+2026-12-10 07:33:22.263 +05:30 [INF] HTTP OPTIONS /api/forms/employee-onboarding/submissions responded 204 in 13.6957 ms
+2026-12-10 07:33:22.275 +05:30 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5024/api/forms/employee-onboarding/submissions - 204 null null 42.9009ms
+2026-12-10 07:33:22.296 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions - application/json 158
+2026-12-10 07:33:22.318 +05:30 [INF] CORS policy execution successful.
+2026-12-10 07:33:22.323 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitForm (DynamicFormAPI)'
+2026-12-10 07:33:22.362 +05:30 [INF] Route matched with {action = "SubmitForm", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SubmitForm(System.String, DynamicFormAPI.DTOs.CreateSubmissionRequest) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 07:33:22.558 +05:30 [INF] Form submission started. FormId: employee-onboarding
+2026-12-10 07:33:22.571 +05:30 [INF] Starting submission processing for FormId: employee-onboarding
+2026-12-10 07:33:22.577 +05:30 [INF] Form definition retrieved. FormId: employee-onboarding
+2026-12-10 07:33:22.615 +05:30 [INF] Submission validation successful. FormId: employee-onboarding
+2026-12-10 07:33:22.673 +05:30 [INF] Starting database insert. SubmissionId: "d8903b03-145c-4b4d-be61-6884a22e3cab"
+2026-12-10 07:33:23.564 +05:30 [INF] Database connection opened for insert. SubmissionId: "d8903b03-145c-4b4d-be61-6884a22e3cab"
+2026-12-10 07:33:23.729 +05:30 [INF] Database insert completed successfully. SubmissionId: "d8903b03-145c-4b4d-be61-6884a22e3cab"
+2026-12-10 07:33:23.757 +05:30 [INF] Submission saved successfully. SubmissionId: "d8903b03-145c-4b4d-be61-6884a22e3cab"
+2026-12-10 07:33:23.768 +05:30 [INF] Creating audit event. Action: FormSubmitted, EntityType: Submission
+2026-12-10 07:33:24.350 +05:30 [INF] Form submitted successfully. FormId: employee-onboarding, SubmissionId: "d8903b03-145c-4b4d-be61-6884a22e3cab"
+2026-12-10 07:33:24.362 +05:30 [INF] Executing ObjectResult, writing value of type 'DynamicFormAPI.DTOs.SubmissionResponseDto'.
+2026-12-10 07:33:24.383 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.SubmitForm (DynamicFormAPI) in 2009.1462ms
+2026-12-10 07:33:24.388 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitForm (DynamicFormAPI)'
+2026-12-10 07:33:24.399 +05:30 [INF] HTTP POST /api/forms/employee-onboarding/submissions responded 201 in 2083.8184 ms
+2026-12-10 07:33:24.413 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions - 201 null application/json; charset=utf-8 2117.9028ms
+2026-12-10 07:34:33.782 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - null null
+2026-12-10 07:34:33.799 +05:30 [INF] CORS policy execution successful.
+2026-12-10 07:34:33.801 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 07:34:33.803 +05:30 [INF] Route matched with {action = "GetForm", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetForm(System.String) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 07:34:33.822 +05:30 [INF] GetForm started for FormId: employee-onboarding
+2026-12-10 07:34:33.825 +05:30 [INF] Form retrieved successfully. FormId: employee-onboarding
+2026-12-10 07:34:33.827 +05:30 [INF] Executing OkObjectResult, writing value of type 'DynamicFormAPI.Models.FormDefinition'.
+2026-12-10 07:34:33.832 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI) in 24.4607ms
+2026-12-10 07:34:33.834 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 07:34:33.836 +05:30 [INF] HTTP GET /api/forms/employee-onboarding responded 200 in 36.9805 ms
+2026-12-10 07:34:33.842 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - 200 null application/json; charset=utf-8 59.3741ms
+2026-12-10 07:34:34.749 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - null null
+2026-12-10 07:34:34.783 +05:30 [INF] CORS policy execution successful.
+2026-12-10 07:34:34.786 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 07:34:34.791 +05:30 [INF] Route matched with {action = "GetForm", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetForm(System.String) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 07:34:34.797 +05:30 [INF] GetForm started for FormId: employee-onboarding
+2026-12-10 07:34:34.800 +05:30 [INF] Form retrieved successfully. FormId: employee-onboarding
+2026-12-10 07:34:34.804 +05:30 [INF] Executing OkObjectResult, writing value of type 'DynamicFormAPI.Models.FormDefinition'.
+2026-12-10 07:34:34.809 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI) in 11.9152ms
+2026-12-10 07:34:34.812 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 07:34:34.814 +05:30 [INF] HTTP GET /api/forms/employee-onboarding responded 200 in 31.4151 ms
+2026-12-10 07:34:34.818 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - 200 null application/json; charset=utf-8 69.2745ms
+2026-12-10 07:34:41.536 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions - application/json 195
+2026-12-10 07:34:41.557 +05:30 [INF] CORS policy execution failed.
+2026-12-10 07:34:41.571 +05:30 [INF] Request origin http://localhost:5024 does not have permission to access the resource.
+2026-12-10 07:34:41.581 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitForm (DynamicFormAPI)'
+2026-12-10 07:34:41.588 +05:30 [INF] Route matched with {action = "SubmitForm", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SubmitForm(System.String, DynamicFormAPI.DTOs.CreateSubmissionRequest) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 07:34:41.607 +05:30 [INF] Form submission started. FormId: employee-onboarding
+2026-12-10 07:34:41.614 +05:30 [INF] Starting submission processing for FormId: employee-onboarding
+2026-12-10 07:34:41.619 +05:30 [INF] Form definition retrieved. FormId: employee-onboarding
+2026-12-10 07:34:41.625 +05:30 [INF] Submission validation successful. FormId: employee-onboarding
+2026-12-10 07:34:41.631 +05:30 [INF] Starting database insert. SubmissionId: "8d0fa81d-d7f9-42c4-9bd3-16b0a45c4479"
+2026-12-10 07:34:41.638 +05:30 [INF] Database connection opened for insert. SubmissionId: "8d0fa81d-d7f9-42c4-9bd3-16b0a45c4479"
+2026-12-10 07:34:41.657 +05:30 [INF] Database insert completed successfully. SubmissionId: "8d0fa81d-d7f9-42c4-9bd3-16b0a45c4479"
+2026-12-10 07:34:41.663 +05:30 [INF] Submission saved successfully. SubmissionId: "8d0fa81d-d7f9-42c4-9bd3-16b0a45c4479"
+2026-12-10 07:34:41.672 +05:30 [INF] Creating audit event. Action: FormSubmitted, EntityType: Submission
+2026-12-10 07:34:41.972 +05:30 [INF] Form submitted successfully. FormId: employee-onboarding, SubmissionId: "8d0fa81d-d7f9-42c4-9bd3-16b0a45c4479"
+2026-12-10 07:34:41.978 +05:30 [INF] Executing ObjectResult, writing value of type 'DynamicFormAPI.DTOs.SubmissionResponseDto'.
+2026-12-10 07:34:41.985 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.SubmitForm (DynamicFormAPI) in 382.0124ms
+2026-12-10 07:34:41.992 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitForm (DynamicFormAPI)'
+2026-12-10 07:34:41.998 +05:30 [INF] HTTP POST /api/forms/employee-onboarding/submissions responded 201 in 440.9940 ms
+2026-12-10 07:34:42.008 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions - 201 null application/json; charset=utf-8 472.6397ms
+2026-12-10 07:35:42.185 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions - application/json 195
+2026-12-10 07:35:42.217 +05:30 [INF] CORS policy execution failed.
+2026-12-10 07:35:42.226 +05:30 [INF] Request origin http://localhost:5024 does not have permission to access the resource.
+2026-12-10 07:35:42.236 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitForm (DynamicFormAPI)'
+2026-12-10 07:35:42.243 +05:30 [INF] Route matched with {action = "SubmitForm", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SubmitForm(System.String, DynamicFormAPI.DTOs.CreateSubmissionRequest) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 07:35:42.258 +05:30 [INF] Form submission started. FormId: employee-onboarding
+2026-12-10 07:35:42.263 +05:30 [INF] Starting submission processing for FormId: employee-onboarding
+2026-12-10 07:35:42.269 +05:30 [INF] Form definition retrieved. FormId: employee-onboarding
+2026-12-10 07:35:42.276 +05:30 [INF] Submission validation successful. FormId: employee-onboarding
+2026-12-10 07:35:42.281 +05:30 [INF] Starting database insert. SubmissionId: "3b6ec031-767e-4e16-bfe3-a71b344a558f"
+2026-12-10 07:35:42.288 +05:30 [INF] Database connection opened for insert. SubmissionId: "3b6ec031-767e-4e16-bfe3-a71b344a558f"
+2026-12-10 07:35:42.309 +05:30 [INF] Database insert completed successfully. SubmissionId: "3b6ec031-767e-4e16-bfe3-a71b344a558f"
+2026-12-10 07:35:42.319 +05:30 [INF] Submission saved successfully. SubmissionId: "3b6ec031-767e-4e16-bfe3-a71b344a558f"
+2026-12-10 07:35:47.409 +05:30 [INF] Creating audit event. Action: FormSubmitted, EntityType: Submission
+2026-12-10 07:36:27.375 +05:30 [INF] Form submitted successfully. FormId: employee-onboarding, SubmissionId: "3b6ec031-767e-4e16-bfe3-a71b344a558f"
+2026-12-10 07:36:27.379 +05:30 [INF] Executing ObjectResult, writing value of type 'DynamicFormAPI.DTOs.SubmissionResponseDto'.
+2026-12-10 07:36:27.383 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.SubmitForm (DynamicFormAPI) in 45126.6635ms
+2026-12-10 07:36:27.387 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitForm (DynamicFormAPI)'
+2026-12-10 07:36:27.391 +05:30 [INF] HTTP POST /api/forms/employee-onboarding/submissions responded 201 in 45173.6523 ms
+2026-12-10 07:36:27.397 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions - 201 null application/json; charset=utf-8 45212.2646ms
+2026-12-10 07:36:31.154 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions - application/json 195
+2026-12-10 07:36:31.179 +05:30 [INF] CORS policy execution failed.
+2026-12-10 07:36:31.183 +05:30 [INF] Request origin http://localhost:5024 does not have permission to access the resource.
+2026-12-10 07:36:31.187 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitForm (DynamicFormAPI)'
+2026-12-10 07:36:31.191 +05:30 [INF] Route matched with {action = "SubmitForm", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SubmitForm(System.String, DynamicFormAPI.DTOs.CreateSubmissionRequest) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 07:36:31.199 +05:30 [INF] Form submission started. FormId: employee-onboarding
+2026-12-10 07:36:31.203 +05:30 [INF] Starting submission processing for FormId: employee-onboarding
+2026-12-10 07:36:31.207 +05:30 [INF] Form definition retrieved. FormId: employee-onboarding
+2026-12-10 07:36:31.210 +05:30 [INF] Submission validation successful. FormId: employee-onboarding
+2026-12-10 07:36:31.214 +05:30 [INF] Starting database insert. SubmissionId: "800db704-6fb3-4fb1-b35f-8564ac2e3c83"
+2026-12-10 07:36:31.216 +05:30 [INF] Database connection opened for insert. SubmissionId: "800db704-6fb3-4fb1-b35f-8564ac2e3c83"
+2026-12-10 07:36:31.224 +05:30 [INF] Database insert completed successfully. SubmissionId: "800db704-6fb3-4fb1-b35f-8564ac2e3c83"
+2026-12-10 07:36:31.226 +05:30 [INF] Submission saved successfully. SubmissionId: "800db704-6fb3-4fb1-b35f-8564ac2e3c83"
+2026-12-10 07:36:46.046 +05:30 [INF] Creating audit event. Action: FormSubmitted, EntityType: Submission
+2026-12-10 07:39:45.218 +05:30 [INF] Form submitted successfully. FormId: employee-onboarding, SubmissionId: "800db704-6fb3-4fb1-b35f-8564ac2e3c83"
+2026-12-10 07:39:45.223 +05:30 [INF] Executing ObjectResult, writing value of type 'DynamicFormAPI.DTOs.SubmissionResponseDto'.
+2026-12-10 07:39:45.230 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.SubmitForm (DynamicFormAPI) in 194031.59ms
+2026-12-10 07:39:45.237 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitForm (DynamicFormAPI)'
+2026-12-10 07:39:45.243 +05:30 [INF] HTTP POST /api/forms/employee-onboarding/submissions responded 201 in 194063.7373 ms
+2026-12-10 07:39:45.253 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions - 201 null application/json; charset=utf-8 194099.2645ms
+2026-12-10 07:39:47.768 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions - application/json 195
+2026-12-10 07:39:47.793 +05:30 [INF] CORS policy execution failed.
+2026-12-10 07:39:47.798 +05:30 [INF] Request origin http://localhost:5024 does not have permission to access the resource.
+2026-12-10 07:39:47.804 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitForm (DynamicFormAPI)'
+2026-12-10 07:39:47.810 +05:30 [INF] Route matched with {action = "SubmitForm", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SubmitForm(System.String, DynamicFormAPI.DTOs.CreateSubmissionRequest) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 07:39:47.820 +05:30 [INF] Form submission started. FormId: employee-onboarding
+2026-12-10 07:39:47.829 +05:30 [INF] Starting submission processing for FormId: employee-onboarding
+2026-12-10 07:39:47.834 +05:30 [INF] Form definition retrieved. FormId: employee-onboarding
+2026-12-10 07:39:47.842 +05:30 [INF] Submission validation successful. FormId: employee-onboarding
+2026-12-10 07:39:47.845 +05:30 [INF] Starting database insert. SubmissionId: "41a21551-faeb-4ce7-bf17-e115476d1154"
+2026-12-10 07:39:47.849 +05:30 [INF] Database connection opened for insert. SubmissionId: "41a21551-faeb-4ce7-bf17-e115476d1154"
+2026-12-10 07:39:47.864 +05:30 [INF] Database insert completed successfully. SubmissionId: "41a21551-faeb-4ce7-bf17-e115476d1154"
+2026-12-10 07:39:47.868 +05:30 [INF] Submission saved successfully. SubmissionId: "41a21551-faeb-4ce7-bf17-e115476d1154"
+2026-12-10 07:39:49.689 +05:30 [INF] Creating audit event. Action: FormSubmitted, EntityType: Submission
+2026-12-10 07:39:49.710 +05:30 [INF] Audit record saved. AuditId: "a393815b-a7c3-4283-b027-f995243ab99d", Action: FormSubmitted
+2026-12-10 07:39:49.717 +05:30 [INF] Form submitted successfully. FormId: employee-onboarding, SubmissionId: "41a21551-faeb-4ce7-bf17-e115476d1154"
+2026-12-10 07:39:49.723 +05:30 [INF] Executing ObjectResult, writing value of type 'DynamicFormAPI.DTOs.SubmissionResponseDto'.
+2026-12-10 07:39:49.729 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.SubmitForm (DynamicFormAPI) in 1910.3373ms
+2026-12-10 07:39:49.737 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitForm (DynamicFormAPI)'
+2026-12-10 07:39:49.742 +05:30 [INF] HTTP POST /api/forms/employee-onboarding/submissions responded 201 in 1948.8277 ms
+2026-12-10 07:39:49.752 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions - 201 null application/json; charset=utf-8 1985.0238ms
+2026-12-10 07:40:56.031 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions/upload - multipart/form-data; boundary=----WebKitFormBoundarySp7rTFss4BrlRqsO 125572
+2026-12-10 07:40:56.070 +05:30 [INF] CORS policy execution failed.
+2026-12-10 07:40:56.075 +05:30 [INF] Request origin http://localhost:5024 does not have permission to access the resource.
+2026-12-10 07:40:56.081 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitFormWithFiles (DynamicFormAPI)'
+2026-12-10 07:40:56.131 +05:30 [INF] Route matched with {action = "SubmitFormWithFiles", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SubmitFormWithFiles(System.String, DynamicFormAPI.DTOs.SubmissionFormData) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 07:40:56.265 +05:30 [INF] File submission started. FormId: employee-onboarding
+2026-12-10 07:40:56.271 +05:30 [INF] Files received for submission. FormId: employee-onboarding, FileCount: 1
+2026-12-10 07:40:56.285 +05:30 [INF] Starting file submission processing. FormId: employee-onboarding
+2026-12-10 07:40:56.291 +05:30 [INF] Received 1 uploaded files. FormId: employee-onboarding
+2026-12-10 07:40:56.314 +05:30 [INF] File saved successfully. FieldName: profilePhoto, FormId: employee-onboarding
+2026-12-10 07:40:56.344 +05:30 [INF] Starting database insert. SubmissionId: "7be274f1-c41f-46e3-91f8-43644c1bc61e"
+2026-12-10 07:40:56.348 +05:30 [INF] Database connection opened for insert. SubmissionId: "7be274f1-c41f-46e3-91f8-43644c1bc61e"
+2026-12-10 07:40:56.360 +05:30 [INF] Database insert completed successfully. SubmissionId: "7be274f1-c41f-46e3-91f8-43644c1bc61e"
+2026-12-10 07:40:56.364 +05:30 [INF] File submission saved successfully. SubmissionId: "7be274f1-c41f-46e3-91f8-43644c1bc61e"
+2026-12-10 07:40:58.543 +05:30 [INF] Creating audit event. Action: FormSubmittedWithFiles, EntityType: Submission
+2026-12-10 07:40:58.562 +05:30 [INF] Audit record saved. AuditId: "7ab743ca-950d-49e1-aa6a-70461e42fa26", Action: FormSubmittedWithFiles
+2026-12-10 07:40:58.569 +05:30 [INF] File submission completed successfully. FormId: employee-onboarding, SubmissionId: "7be274f1-c41f-46e3-91f8-43644c1bc61e"
+2026-12-10 07:40:58.578 +05:30 [INF] Executing ObjectResult, writing value of type 'DynamicFormAPI.DTOs.SubmissionResponseDto'.
+2026-12-10 07:40:58.586 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.SubmitFormWithFiles (DynamicFormAPI) in 2444.7923ms
+2026-12-10 07:40:58.593 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitFormWithFiles (DynamicFormAPI)'
+2026-12-10 07:40:58.598 +05:30 [INF] HTTP POST /api/forms/employee-onboarding/submissions/upload responded 201 in 2528.5383 ms
+2026-12-10 07:40:58.610 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions/upload - 201 null application/json; charset=utf-8 2578.8469ms
+2026-12-10 07:42:24.862 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - null null
+2026-12-10 07:42:24.875 +05:30 [INF] CORS policy execution successful.
+2026-12-10 07:42:24.877 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 07:42:24.879 +05:30 [INF] Route matched with {action = "GetForm", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetForm(System.String) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 07:42:24.883 +05:30 [INF] GetForm started for FormId: employee-onboarding
+2026-12-10 07:42:24.885 +05:30 [INF] Form retrieved successfully. FormId: employee-onboarding
+2026-12-10 07:42:24.887 +05:30 [INF] Executing OkObjectResult, writing value of type 'DynamicFormAPI.Models.FormDefinition'.
+2026-12-10 07:42:24.890 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI) in 7.4745ms
+2026-12-10 07:42:24.892 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 07:42:24.894 +05:30 [INF] HTTP GET /api/forms/employee-onboarding responded 200 in 18.7693 ms
+2026-12-10 07:42:24.898 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - 200 null application/json; charset=utf-8 36.7275ms
+2026-12-10 07:42:37.045 +05:30 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5024/api/forms/employee-onboarding/submissions - null null
+2026-12-10 07:42:37.066 +05:30 [INF] CORS policy execution successful.
+2026-12-10 07:42:37.070 +05:30 [INF] HTTP OPTIONS /api/forms/employee-onboarding/submissions responded 204 in 4.8522 ms
+2026-12-10 07:42:37.080 +05:30 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5024/api/forms/employee-onboarding/submissions - 204 null null 35.4016ms
+2026-12-10 07:42:37.100 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions - application/json 137
+2026-12-10 07:42:37.116 +05:30 [INF] CORS policy execution successful.
+2026-12-10 07:42:37.123 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitForm (DynamicFormAPI)'
+2026-12-10 07:42:37.129 +05:30 [INF] Route matched with {action = "SubmitForm", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SubmitForm(System.String, DynamicFormAPI.DTOs.CreateSubmissionRequest) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 07:42:37.141 +05:30 [INF] Form submission started. FormId: employee-onboarding
+2026-12-10 07:42:37.145 +05:30 [INF] Starting submission processing for FormId: employee-onboarding
+2026-12-10 07:42:37.151 +05:30 [INF] Form definition retrieved. FormId: employee-onboarding
+2026-12-10 07:42:37.156 +05:30 [INF] Submission validation successful. FormId: employee-onboarding
+2026-12-10 07:42:37.161 +05:30 [INF] Starting database insert. SubmissionId: "e348bbf1-8768-4173-9202-8988299fe2b8"
+2026-12-10 07:42:37.166 +05:30 [INF] Database connection opened for insert. SubmissionId: "e348bbf1-8768-4173-9202-8988299fe2b8"
+2026-12-10 07:42:37.183 +05:30 [INF] Database insert completed successfully. SubmissionId: "e348bbf1-8768-4173-9202-8988299fe2b8"
+2026-12-10 07:42:37.188 +05:30 [INF] Submission saved successfully. SubmissionId: "e348bbf1-8768-4173-9202-8988299fe2b8"
+2026-12-10 07:42:49.297 +05:30 [INF] Creating audit event. Action: FormSubmitted, EntityType: Submission
+2026-12-10 07:42:49.321 +05:30 [INF] Audit record saved. AuditId: "32b278d2-a094-482b-abe7-acb10eaed48d", Action: FormSubmitted
+2026-12-10 07:42:49.327 +05:30 [INF] Form submitted successfully. FormId: employee-onboarding, SubmissionId: "e348bbf1-8768-4173-9202-8988299fe2b8"
+2026-12-10 07:42:49.335 +05:30 [INF] Executing ObjectResult, writing value of type 'DynamicFormAPI.DTOs.SubmissionResponseDto'.
+2026-12-10 07:42:49.342 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.SubmitForm (DynamicFormAPI) in 12202.6298ms
+2026-12-10 07:42:49.351 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitForm (DynamicFormAPI)'
+2026-12-10 07:42:49.358 +05:30 [INF] HTTP POST /api/forms/employee-onboarding/submissions responded 201 in 12241.4773 ms
+2026-12-10 07:42:49.370 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions - 201 null application/json; charset=utf-8 12269.3421ms
+2026-12-10 07:43:32.369 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions/upload - multipart/form-data; boundary=----WebKitFormBoundaryKcJ9cIXvAaO3RxI3 94777
+2026-12-10 07:43:32.388 +05:30 [INF] CORS policy execution successful.
+2026-12-10 07:43:32.393 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitFormWithFiles (DynamicFormAPI)'
+2026-12-10 07:43:32.400 +05:30 [INF] Route matched with {action = "SubmitFormWithFiles", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SubmitFormWithFiles(System.String, DynamicFormAPI.DTOs.SubmissionFormData) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 07:43:32.418 +05:30 [INF] File submission started. FormId: employee-onboarding
+2026-12-10 07:43:32.423 +05:30 [INF] Files received for submission. FormId: employee-onboarding, FileCount: 1
+2026-12-10 07:43:32.430 +05:30 [INF] Starting file submission processing. FormId: employee-onboarding
+2026-12-10 07:43:32.435 +05:30 [INF] Received 1 uploaded files. FormId: employee-onboarding
+2026-12-10 07:43:32.459 +05:30 [INF] File saved successfully. FieldName: profilePhoto, FormId: employee-onboarding
+2026-12-10 07:43:32.465 +05:30 [INF] Starting database insert. SubmissionId: "4fe6f57a-7496-4e73-8ca1-21f20090dbd3"
+2026-12-10 07:43:32.472 +05:30 [INF] Database connection opened for insert. SubmissionId: "4fe6f57a-7496-4e73-8ca1-21f20090dbd3"
+2026-12-10 07:43:32.486 +05:30 [INF] Database insert completed successfully. SubmissionId: "4fe6f57a-7496-4e73-8ca1-21f20090dbd3"
+2026-12-10 07:43:32.491 +05:30 [INF] File submission saved successfully. SubmissionId: "4fe6f57a-7496-4e73-8ca1-21f20090dbd3"
+2026-12-10 07:43:32.496 +05:30 [INF] Creating audit event. Action: FormSubmittedWithFiles, EntityType: Submission
+2026-12-10 07:43:32.513 +05:30 [INF] Audit record saved. AuditId: "53995c45-782f-4d5c-b219-675695e98a60", Action: FormSubmittedWithFiles
+2026-12-10 07:43:32.521 +05:30 [INF] File submission completed successfully. FormId: employee-onboarding, SubmissionId: "4fe6f57a-7496-4e73-8ca1-21f20090dbd3"
+2026-12-10 07:43:32.527 +05:30 [INF] Executing ObjectResult, writing value of type 'DynamicFormAPI.DTOs.SubmissionResponseDto'.
+2026-12-10 07:43:32.533 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.SubmitFormWithFiles (DynamicFormAPI) in 123.6823ms
+2026-12-10 07:43:32.541 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitFormWithFiles (DynamicFormAPI)'
+2026-12-10 07:43:32.546 +05:30 [INF] HTTP POST /api/forms/employee-onboarding/submissions/upload responded 201 in 158.6646 ms
+2026-12-10 07:43:32.557 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions/upload - 201 null application/json; charset=utf-8 188.4101ms
+2026-12-10 07:44:50.652 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions/upload - multipart/form-data; boundary=----WebKitFormBoundaryCl4BIt3tya4wbsgL 94778
+2026-12-10 07:44:50.666 +05:30 [INF] CORS policy execution successful.
+2026-12-10 07:44:50.671 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitFormWithFiles (DynamicFormAPI)'
+2026-12-10 07:44:50.676 +05:30 [INF] Route matched with {action = "SubmitFormWithFiles", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SubmitFormWithFiles(System.String, DynamicFormAPI.DTOs.SubmissionFormData) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 07:44:50.693 +05:30 [INF] File submission started. FormId: employee-onboarding
+2026-12-10 07:44:50.698 +05:30 [INF] Files received for submission. FormId: employee-onboarding, FileCount: 1
+2026-12-10 07:44:50.703 +05:30 [INF] Starting file submission processing. FormId: employee-onboarding
+2026-12-10 07:44:50.708 +05:30 [INF] Received 1 uploaded files. FormId: employee-onboarding
+2026-12-10 07:44:50.721 +05:30 [INF] File saved successfully. FieldName: profilePhoto, FormId: employee-onboarding
+2026-12-10 07:44:50.728 +05:30 [INF] Starting database insert. SubmissionId: "0871a397-75e9-4b35-83c4-6c055c10df14"
+2026-12-10 07:44:50.734 +05:30 [INF] Database connection opened for insert. SubmissionId: "0871a397-75e9-4b35-83c4-6c055c10df14"
+2026-12-10 07:44:50.749 +05:30 [INF] Database insert completed successfully. SubmissionId: "0871a397-75e9-4b35-83c4-6c055c10df14"
+2026-12-10 07:44:50.754 +05:30 [INF] File submission saved successfully. SubmissionId: "0871a397-75e9-4b35-83c4-6c055c10df14"
+2026-12-10 07:44:50.760 +05:30 [INF] Creating audit event. Action: FormSubmittedWithFiles, EntityType: Submission
+2026-12-10 07:44:50.776 +05:30 [INF] Audit record saved. AuditId: "5cc502af-220b-40bb-960e-8a380b4b13ed", Action: FormSubmittedWithFiles
+2026-12-10 07:44:50.783 +05:30 [INF] File submission completed successfully. FormId: employee-onboarding, SubmissionId: "0871a397-75e9-4b35-83c4-6c055c10df14"
+2026-12-10 07:44:50.790 +05:30 [INF] Executing ObjectResult, writing value of type 'DynamicFormAPI.DTOs.SubmissionResponseDto'.
+2026-12-10 07:44:50.797 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.SubmitFormWithFiles (DynamicFormAPI) in 110.0563ms
+2026-12-10 07:44:50.805 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitFormWithFiles (DynamicFormAPI)'
+2026-12-10 07:44:50.810 +05:30 [INF] HTTP POST /api/forms/employee-onboarding/submissions/upload responded 201 in 144.6376 ms
+2026-12-10 07:44:50.820 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions/upload - 201 null application/json; charset=utf-8 168.7478ms
+2026-12-10 07:48:21.065 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions/upload - multipart/form-data; boundary=----WebKitFormBoundary0OVpnz5Au36U4Uug 2973831
+2026-12-10 07:48:21.088 +05:30 [INF] CORS policy execution failed.
+2026-12-10 07:48:21.092 +05:30 [INF] Request origin http://localhost:5024 does not have permission to access the resource.
+2026-12-10 07:48:21.097 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitFormWithFiles (DynamicFormAPI)'
+2026-12-10 07:48:21.102 +05:30 [INF] Route matched with {action = "SubmitFormWithFiles", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SubmitFormWithFiles(System.String, DynamicFormAPI.DTOs.SubmissionFormData) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 07:48:21.190 +05:30 [INF] File submission started. FormId: employee-onboarding
+2026-12-10 07:48:21.194 +05:30 [INF] Files received for submission. FormId: employee-onboarding, FileCount: 2
+2026-12-10 07:48:21.199 +05:30 [INF] Starting file submission processing. FormId: employee-onboarding
+2026-12-10 07:48:21.202 +05:30 [INF] Received 2 uploaded files. FormId: employee-onboarding
+2026-12-10 07:48:21.212 +05:30 [INF] File saved successfully. FieldName: profilePhoto, FormId: employee-onboarding
+2026-12-10 07:48:21.237 +05:30 [INF] File saved successfully. FieldName: introVideo, FormId: employee-onboarding
+2026-12-10 07:48:21.243 +05:30 [INF] Starting database insert. SubmissionId: "a8df74e8-90c2-40b0-a129-9dbdf6060813"
+2026-12-10 07:48:21.248 +05:30 [INF] Database connection opened for insert. SubmissionId: "a8df74e8-90c2-40b0-a129-9dbdf6060813"
+2026-12-10 07:48:21.261 +05:30 [INF] Database insert completed successfully. SubmissionId: "a8df74e8-90c2-40b0-a129-9dbdf6060813"
+2026-12-10 07:48:21.264 +05:30 [INF] File submission saved successfully. SubmissionId: "a8df74e8-90c2-40b0-a129-9dbdf6060813"
+2026-12-10 07:48:21.267 +05:30 [INF] Creating audit event. Action: FormSubmittedWithFiles, EntityType: Submission
+2026-12-10 07:48:21.279 +05:30 [INF] Audit record saved. AuditId: "51c427fc-63db-49b6-88f9-59aac8153960", Action: FormSubmittedWithFiles
+2026-12-10 07:48:21.283 +05:30 [INF] File submission completed successfully. FormId: employee-onboarding, SubmissionId: "a8df74e8-90c2-40b0-a129-9dbdf6060813"
+2026-12-10 07:48:21.288 +05:30 [INF] Executing ObjectResult, writing value of type 'DynamicFormAPI.DTOs.SubmissionResponseDto'.
+2026-12-10 07:48:21.293 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.SubmitFormWithFiles (DynamicFormAPI) in 183.2731ms
+2026-12-10 07:48:21.299 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitFormWithFiles (DynamicFormAPI)'
+2026-12-10 07:48:21.302 +05:30 [INF] HTTP POST /api/forms/employee-onboarding/submissions/upload responded 201 in 214.9833 ms
+2026-12-10 07:48:21.311 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions/upload - 201 null application/json; charset=utf-8 246.0314ms
+2026-12-10 07:50:51.749 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - null null
+2026-12-10 07:50:51.758 +05:30 [INF] CORS policy execution successful.
+2026-12-10 07:50:51.761 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 07:50:51.764 +05:30 [INF] Route matched with {action = "GetForm", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetForm(System.String) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 07:50:51.768 +05:30 [INF] GetForm started for FormId: employee-onboarding
+2026-12-10 07:50:51.771 +05:30 [INF] Form retrieved successfully. FormId: employee-onboarding
+2026-12-10 07:50:51.780 +05:30 [INF] Executing OkObjectResult, writing value of type 'DynamicFormAPI.Models.FormDefinition'.
+2026-12-10 07:50:51.783 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI) in 15.0933ms
+2026-12-10 07:50:51.786 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 07:50:51.790 +05:30 [INF] HTTP GET /api/forms/employee-onboarding responded 200 in 32.0359 ms
+2026-12-10 07:50:51.793 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - 200 null application/json; charset=utf-8 43.6527ms
+2026-12-10 07:52:04.608 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions/upload - multipart/form-data; boundary=----WebKitFormBoundaryfgU4lI7aNeujJC5k 165791
+2026-12-10 07:52:04.626 +05:30 [INF] CORS policy execution successful.
+2026-12-10 07:52:04.630 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitFormWithFiles (DynamicFormAPI)'
+2026-12-10 07:52:04.637 +05:30 [INF] Route matched with {action = "SubmitFormWithFiles", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SubmitFormWithFiles(System.String, DynamicFormAPI.DTOs.SubmissionFormData) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 07:52:04.661 +05:30 [INF] File submission started. FormId: employee-onboarding
+2026-12-10 07:52:04.667 +05:30 [INF] Files received for submission. FormId: employee-onboarding, FileCount: 1
+2026-12-10 07:52:04.674 +05:30 [INF] Starting file submission processing. FormId: employee-onboarding
+2026-12-10 07:52:04.679 +05:30 [INF] Received 1 uploaded files. FormId: employee-onboarding
+2026-12-10 07:52:04.693 +05:30 [INF] File saved successfully. FieldName: profilePhoto, FormId: employee-onboarding
+2026-12-10 07:52:04.701 +05:30 [INF] Starting database insert. SubmissionId: "b5ee7872-7193-4bed-afe8-0c93751d5fd1"
+2026-12-10 07:52:04.709 +05:30 [INF] Database connection opened for insert. SubmissionId: "b5ee7872-7193-4bed-afe8-0c93751d5fd1"
+2026-12-10 07:52:04.725 +05:30 [INF] Database insert completed successfully. SubmissionId: "b5ee7872-7193-4bed-afe8-0c93751d5fd1"
+2026-12-10 07:52:04.729 +05:30 [INF] File submission saved successfully. SubmissionId: "b5ee7872-7193-4bed-afe8-0c93751d5fd1"
+2026-12-10 07:52:04.733 +05:30 [INF] Creating audit event. Action: FormSubmittedWithFiles, EntityType: Submission
+2026-12-10 07:52:04.745 +05:30 [INF] Audit record saved. AuditId: "e5bd0b57-9ded-41d3-918e-52d4f15828a8", Action: FormSubmittedWithFiles
+2026-12-10 07:52:04.749 +05:30 [INF] File submission completed successfully. FormId: employee-onboarding, SubmissionId: "b5ee7872-7193-4bed-afe8-0c93751d5fd1"
+2026-12-10 07:52:04.754 +05:30 [INF] Executing ObjectResult, writing value of type 'DynamicFormAPI.DTOs.SubmissionResponseDto'.
+2026-12-10 07:52:04.759 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.SubmitFormWithFiles (DynamicFormAPI) in 112.5406ms
+2026-12-10 07:52:04.765 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitFormWithFiles (DynamicFormAPI)'
+2026-12-10 07:52:04.769 +05:30 [INF] HTTP POST /api/forms/employee-onboarding/submissions/upload responded 201 in 143.2196 ms
+2026-12-10 07:52:04.777 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions/upload - 201 null application/json; charset=utf-8 169.1611ms
+2026-12-10 07:52:59.405 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - null null
+2026-12-10 07:52:59.410 +05:30 [INF] CORS policy execution successful.
+2026-12-10 07:52:59.412 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 07:52:59.414 +05:30 [INF] Route matched with {action = "GetForm", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetForm(System.String) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 07:52:59.417 +05:30 [INF] GetForm started for FormId: employee-onboarding
+2026-12-10 07:52:59.420 +05:30 [INF] Form retrieved successfully. FormId: employee-onboarding
+2026-12-10 07:52:59.422 +05:30 [INF] Executing OkObjectResult, writing value of type 'DynamicFormAPI.Models.FormDefinition'.
+2026-12-10 07:52:59.425 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI) in 8.8925ms
+2026-12-10 07:52:59.429 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 07:52:59.431 +05:30 [INF] HTTP GET /api/forms/employee-onboarding responded 200 in 21.6853 ms
+2026-12-10 07:52:59.434 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - 200 null application/json; charset=utf-8 29.6806ms
+2026-12-10 07:52:59.757 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - null null
+2026-12-10 07:52:59.762 +05:30 [INF] CORS policy execution successful.
+2026-12-10 07:52:59.763 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 07:52:59.765 +05:30 [INF] Route matched with {action = "GetForm", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetForm(System.String) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 07:52:59.787 +05:30 [INF] GetForm started for FormId: employee-onboarding
+2026-12-10 07:52:59.788 +05:30 [INF] Form retrieved successfully. FormId: employee-onboarding
+2026-12-10 07:52:59.789 +05:30 [INF] Executing OkObjectResult, writing value of type 'DynamicFormAPI.Models.FormDefinition'.
+2026-12-10 07:52:59.792 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI) in 4.8388ms
+2026-12-10 07:52:59.794 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 07:52:59.796 +05:30 [INF] HTTP GET /api/forms/employee-onboarding responded 200 in 34.2174 ms
+2026-12-10 07:52:59.801 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - 200 null application/json; charset=utf-8 44.0852ms
+2026-12-10 07:54:13.723 +05:30 [INF] Application is shutting down...
+2026-12-10 07:55:16.383 +05:30 [INF] Dynamic Form API application started.
+2026-12-10 07:55:16.830 +05:30 [INF] Now listening on: https://localhost:7054
+2026-12-10 07:55:16.835 +05:30 [INF] Now listening on: http://localhost:5024
+2026-12-10 07:55:17.193 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-10 07:55:17.195 +05:30 [INF] Hosting environment: Development
+2026-12-10 07:55:17.197 +05:30 [INF] Content root path: C:\Users\Lenovo\Desktop\TechMahindraAssessment\DynamicFormAPI
+2026-12-10 07:55:34.239 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - null null
+2026-12-10 07:55:34.323 +05:30 [INF] CORS policy execution successful.
+2026-12-10 07:55:34.332 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 07:55:34.377 +05:30 [INF] Route matched with {action = "GetForm", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetForm(System.String) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 07:55:34.416 +05:30 [INF] GetForm started for FormId: employee-onboarding
+2026-12-10 07:55:34.420 +05:30 [INF] Form retrieved successfully. FormId: employee-onboarding
+2026-12-10 07:55:34.433 +05:30 [INF] Executing OkObjectResult, writing value of type 'DynamicFormAPI.Models.FormDefinition'.
+2026-12-10 07:55:34.480 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI) in 93.0817ms
+2026-12-10 07:55:34.483 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 07:55:34.490 +05:30 [INF] HTTP GET /api/forms/employee-onboarding responded 200 in 179.6986 ms
+2026-12-10 07:55:34.497 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - 200 null application/json; charset=utf-8 284.6989ms
+2026-12-10 07:55:51.259 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions/upload - multipart/form-data; boundary=----WebKitFormBoundaryhfcl8ycAjvu3ZFCd 2848620
+2026-12-10 07:55:51.266 +05:30 [INF] CORS policy execution successful.
+2026-12-10 07:55:51.268 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitFormWithFiles (DynamicFormAPI)'
+2026-12-10 07:55:51.284 +05:30 [INF] Route matched with {action = "SubmitFormWithFiles", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SubmitFormWithFiles(System.String, DynamicFormAPI.DTOs.SubmissionFormData) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 07:55:51.377 +05:30 [INF] File submission started. FormId: employee-onboarding
+2026-12-10 07:55:51.396 +05:30 [INF] Files received for submission. FormId: employee-onboarding, FileCount: 1
+2026-12-10 07:55:51.404 +05:30 [INF] Starting file submission processing. FormId: employee-onboarding
+2026-12-10 07:55:51.418 +05:30 [INF] Received 1 uploaded files. FormId: employee-onboarding
+2026-12-10 07:55:51.440 +05:30 [INF] File saved successfully. FieldName: introVideo, FormId: employee-onboarding
+2026-12-10 07:55:51.472 +05:30 [INF] Starting database insert. SubmissionId: "25090fbb-6bf6-4ac6-af3c-01461d21e047"
+2026-12-10 07:55:51.840 +05:30 [INF] Database connection opened for insert. SubmissionId: "25090fbb-6bf6-4ac6-af3c-01461d21e047"
+2026-12-10 07:55:51.921 +05:30 [INF] Database insert completed successfully. SubmissionId: "25090fbb-6bf6-4ac6-af3c-01461d21e047"
+2026-12-10 07:55:51.933 +05:30 [INF] File submission saved successfully. SubmissionId: "25090fbb-6bf6-4ac6-af3c-01461d21e047"
+2026-12-10 07:55:51.938 +05:30 [INF] Creating audit event. Action: FormSubmittedWithFiles, EntityType: Submission
+2026-12-10 07:55:51.956 +05:30 [INF] Audit record saved. AuditId: "22b252d3-11ee-4deb-b4e3-bd30a9bccaac", Action: FormSubmittedWithFiles
+2026-12-10 07:55:51.960 +05:30 [INF] File submission completed successfully. FormId: employee-onboarding, SubmissionId: "25090fbb-6bf6-4ac6-af3c-01461d21e047"
+2026-12-10 07:55:51.966 +05:30 [INF] Executing ObjectResult, writing value of type 'DynamicFormAPI.DTOs.SubmissionResponseDto'.
+2026-12-10 07:55:51.979 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.SubmitFormWithFiles (DynamicFormAPI) in 691.1845ms
+2026-12-10 07:55:51.983 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitFormWithFiles (DynamicFormAPI)'
+2026-12-10 07:55:51.988 +05:30 [INF] HTTP POST /api/forms/employee-onboarding/submissions/upload responded 201 in 723.0350 ms
+2026-12-10 07:55:51.997 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions/upload - 201 null application/json; charset=utf-8 738.0742ms
+2026-12-10 07:58:58.450 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/api/forms/submissions/00000000-0000-0000-0000-000000000000 - null null
+2026-12-10 07:58:58.458 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.GetSubmissionById (DynamicFormAPI)'
+2026-12-10 07:58:58.468 +05:30 [INF] Route matched with {action = "GetSubmissionById", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetSubmissionById(System.Guid) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 07:58:58.478 +05:30 [INF] GetSubmissionById started. SubmissionId: "00000000-0000-0000-0000-000000000000"
+2026-12-10 07:58:58.480 +05:30 [INF] Retrieving submission. SubmissionId: "00000000-0000-0000-0000-000000000000"
+2026-12-10 07:58:58.483 +05:30 [INF] Starting database retrieval. SubmissionId: "00000000-0000-0000-0000-000000000000"
+2026-12-10 07:58:58.533 +05:30 [INF] Executing NotFoundObjectResult, writing value of type '<>f__AnonymousType2`2[[System.Boolean, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-10 07:58:58.538 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.GetSubmissionById (DynamicFormAPI) in 66.8966ms
+2026-12-10 07:58:58.541 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.GetSubmissionById (DynamicFormAPI)'
+2026-12-10 07:58:58.542 +05:30 [INF] HTTP GET /api/forms/submissions/00000000-0000-0000-0000-000000000000 responded 404 in 85.4110 ms
+2026-12-10 07:58:58.545 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/api/forms/submissions/00000000-0000-0000-0000-000000000000 - 404 null application/json; charset=utf-8 94.4946ms
+2026-12-10 08:05:54.130 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - null null
+2026-12-10 08:05:54.142 +05:30 [INF] CORS policy execution successful.
+2026-12-10 08:05:54.144 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 08:05:54.146 +05:30 [INF] Route matched with {action = "GetForm", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetForm(System.String) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 08:05:54.149 +05:30 [INF] GetForm started for FormId: employee-onboarding
+2026-12-10 08:05:54.152 +05:30 [INF] Form retrieved successfully. FormId: employee-onboarding
+2026-12-10 08:05:54.154 +05:30 [INF] Executing OkObjectResult, writing value of type 'DynamicFormAPI.Models.FormDefinition'.
+2026-12-10 08:05:54.156 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI) in 7.8375ms
+2026-12-10 08:05:54.159 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 08:05:54.161 +05:30 [INF] HTTP GET /api/forms/employee-onboarding responded 200 in 18.7287 ms
+2026-12-10 08:05:54.164 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - 200 null application/json; charset=utf-8 34.1907ms
+2026-12-10 08:08:05.080 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - null null
+2026-12-10 08:08:05.092 +05:30 [INF] CORS policy execution successful.
+2026-12-10 08:08:05.093 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 08:08:05.095 +05:30 [INF] Route matched with {action = "GetForm", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetForm(System.String) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 08:08:05.098 +05:30 [INF] GetForm started for FormId: employee-onboarding
+2026-12-10 08:08:05.100 +05:30 [INF] Form retrieved successfully. FormId: employee-onboarding
+2026-12-10 08:08:05.102 +05:30 [INF] Executing OkObjectResult, writing value of type 'DynamicFormAPI.Models.FormDefinition'.
+2026-12-10 08:08:05.104 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI) in 5.548ms
+2026-12-10 08:08:05.106 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 08:08:05.107 +05:30 [INF] HTTP GET /api/forms/employee-onboarding responded 200 in 15.1377 ms
+2026-12-10 08:08:05.110 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - 200 null application/json; charset=utf-8 30.1805ms
+2026-12-10 08:08:25.799 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - null null
+2026-12-10 08:08:25.812 +05:30 [INF] CORS policy execution successful.
+2026-12-10 08:08:25.820 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 08:08:25.821 +05:30 [INF] Route matched with {action = "GetForm", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetForm(System.String) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 08:08:25.824 +05:30 [INF] GetForm started for FormId: employee-onboarding
+2026-12-10 08:08:25.826 +05:30 [INF] Form retrieved successfully. FormId: employee-onboarding
+2026-12-10 08:08:25.828 +05:30 [INF] Executing OkObjectResult, writing value of type 'DynamicFormAPI.Models.FormDefinition'.
+2026-12-10 08:08:25.832 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI) in 7.8042ms
+2026-12-10 08:08:25.834 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 08:08:25.836 +05:30 [INF] HTTP GET /api/forms/employee-onboarding responded 200 in 24.3408 ms
+2026-12-10 08:08:25.839 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - 200 null application/json; charset=utf-8 42.1013ms
+2026-12-10 08:09:04.910 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - null null
+2026-12-10 08:09:04.922 +05:30 [INF] CORS policy execution successful.
+2026-12-10 08:09:04.922 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 08:09:04.923 +05:30 [INF] Route matched with {action = "GetForm", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetForm(System.String) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 08:09:04.931 +05:30 [INF] GetForm started for FormId: employee-onboarding
+2026-12-10 08:09:04.937 +05:30 [INF] Form retrieved successfully. FormId: employee-onboarding
+2026-12-10 08:09:04.939 +05:30 [INF] Executing OkObjectResult, writing value of type 'DynamicFormAPI.Models.FormDefinition'.
+2026-12-10 08:09:04.941 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI) in 12.4793ms
+2026-12-10 08:09:04.944 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 08:09:04.945 +05:30 [INF] HTTP GET /api/forms/employee-onboarding responded 200 in 24.0387 ms
+2026-12-10 08:09:04.949 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - 200 null application/json; charset=utf-8 38.5077ms
+2026-12-10 08:09:19.292 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - null null
+2026-12-10 08:09:19.321 +05:30 [INF] CORS policy execution successful.
+2026-12-10 08:09:19.322 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 08:09:19.324 +05:30 [INF] Route matched with {action = "GetForm", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetForm(System.String) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 08:09:19.328 +05:30 [INF] GetForm started for FormId: employee-onboarding
+2026-12-10 08:09:19.330 +05:30 [INF] Form retrieved successfully. FormId: employee-onboarding
+2026-12-10 08:09:19.331 +05:30 [INF] Executing OkObjectResult, writing value of type 'DynamicFormAPI.Models.FormDefinition'.
+2026-12-10 08:09:19.334 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI) in 6.3636ms
+2026-12-10 08:09:19.336 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 08:09:19.338 +05:30 [INF] HTTP GET /api/forms/employee-onboarding responded 200 in 17.1003 ms
+2026-12-10 08:09:19.341 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - 200 null application/json; charset=utf-8 50.4748ms
+2026-12-10 08:12:33.101 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - null null
+2026-12-10 08:12:33.108 +05:30 [INF] CORS policy execution successful.
+2026-12-10 08:12:33.109 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 08:12:33.111 +05:30 [INF] Route matched with {action = "GetForm", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetForm(System.String) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 08:12:33.114 +05:30 [INF] GetForm started for FormId: employee-onboarding
+2026-12-10 08:12:33.116 +05:30 [INF] Form retrieved successfully. FormId: employee-onboarding
+2026-12-10 08:12:33.117 +05:30 [INF] Executing OkObjectResult, writing value of type 'DynamicFormAPI.Models.FormDefinition'.
+2026-12-10 08:12:33.119 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI) in 4.7818ms
+2026-12-10 08:12:33.121 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 08:12:33.123 +05:30 [INF] HTTP GET /api/forms/employee-onboarding responded 200 in 15.4236 ms
+2026-12-10 08:12:33.128 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - 200 null application/json; charset=utf-8 27.6615ms
+2026-12-10 08:13:54.800 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - null null
+2026-12-10 08:13:54.808 +05:30 [INF] CORS policy execution successful.
+2026-12-10 08:13:54.810 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 08:13:54.811 +05:30 [INF] Route matched with {action = "GetForm", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetForm(System.String) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 08:13:54.814 +05:30 [INF] GetForm started for FormId: employee-onboarding
+2026-12-10 08:13:54.816 +05:30 [INF] Form retrieved successfully. FormId: employee-onboarding
+2026-12-10 08:13:54.818 +05:30 [INF] Executing OkObjectResult, writing value of type 'DynamicFormAPI.Models.FormDefinition'.
+2026-12-10 08:13:54.820 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI) in 6.0381ms
+2026-12-10 08:13:54.823 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 08:13:54.825 +05:30 [INF] HTTP GET /api/forms/employee-onboarding responded 200 in 16.8504 ms
+2026-12-10 08:13:54.828 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - 200 null application/json; charset=utf-8 27.8046ms
+2026-12-10 08:40:23.953 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions - application/json 196
+2026-12-10 08:40:23.959 +05:30 [INF] CORS policy execution failed.
+2026-12-10 08:40:23.960 +05:30 [INF] Request origin http://localhost:5024 does not have permission to access the resource.
+2026-12-10 08:40:23.962 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitForm (DynamicFormAPI)'
+2026-12-10 08:40:23.976 +05:30 [INF] Route matched with {action = "SubmitForm", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SubmitForm(System.String, DynamicFormAPI.DTOs.CreateSubmissionRequest) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 08:40:24.015 +05:30 [INF] Form submission started. FormId: employee-onboarding
+2026-12-10 08:40:24.020 +05:30 [INF] Starting submission processing for FormId: employee-onboarding
+2026-12-10 08:40:24.021 +05:30 [INF] Form definition retrieved. FormId: employee-onboarding
+2026-12-10 08:40:24.023 +05:30 [INF] Submission validation failed. FormId: employee-onboarding, ErrorCount: 1
+2026-12-10 08:40:24.025 +05:30 [INF] Form submission validation failed. FormId: employee-onboarding, ErrorCount: 1
+2026-12-10 08:40:24.027 +05:30 [INF] Executing BadRequestObjectResult, writing value of type '<>f__AnonymousType1`2[[System.Boolean, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.Dictionary`2[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-10 08:40:24.031 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.SubmitForm (DynamicFormAPI) in 52.2225ms
+2026-12-10 08:40:24.034 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitForm (DynamicFormAPI)'
+2026-12-10 08:40:24.036 +05:30 [INF] HTTP POST /api/forms/employee-onboarding/submissions responded 400 in 77.3331 ms
+2026-12-10 08:40:24.038 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions - 400 null application/json; charset=utf-8 85.1979ms
+2026-12-10 08:40:49.960 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions - application/json 176
+2026-12-10 08:40:49.964 +05:30 [INF] CORS policy execution failed.
+2026-12-10 08:40:49.965 +05:30 [INF] Request origin http://localhost:5024 does not have permission to access the resource.
+2026-12-10 08:40:49.967 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitForm (DynamicFormAPI)'
+2026-12-10 08:40:49.969 +05:30 [INF] Route matched with {action = "SubmitForm", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SubmitForm(System.String, DynamicFormAPI.DTOs.CreateSubmissionRequest) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 08:40:49.988 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-12-10 08:40:50.010 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.SubmitForm (DynamicFormAPI) in 37.5381ms
+2026-12-10 08:40:50.012 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitForm (DynamicFormAPI)'
+2026-12-10 08:40:50.013 +05:30 [INF] HTTP POST /api/forms/employee-onboarding/submissions responded 400 in 49.1819 ms
+2026-12-10 08:40:50.016 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions - 400 null application/problem+json; charset=utf-8 56.2988ms
+2026-12-10 08:41:01.763 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions - application/json 196
+2026-12-10 08:41:01.768 +05:30 [INF] CORS policy execution failed.
+2026-12-10 08:41:01.769 +05:30 [INF] Request origin http://localhost:5024 does not have permission to access the resource.
+2026-12-10 08:41:01.771 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitForm (DynamicFormAPI)'
+2026-12-10 08:41:01.773 +05:30 [INF] Route matched with {action = "SubmitForm", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SubmitForm(System.String, DynamicFormAPI.DTOs.CreateSubmissionRequest) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 08:41:01.777 +05:30 [INF] Form submission started. FormId: employee-onboarding
+2026-12-10 08:41:01.779 +05:30 [INF] Starting submission processing for FormId: employee-onboarding
+2026-12-10 08:41:01.780 +05:30 [INF] Form definition retrieved. FormId: employee-onboarding
+2026-12-10 08:41:01.782 +05:30 [INF] Submission validation failed. FormId: employee-onboarding, ErrorCount: 1
+2026-12-10 08:41:01.783 +05:30 [INF] Form submission validation failed. FormId: employee-onboarding, ErrorCount: 1
+2026-12-10 08:41:01.785 +05:30 [INF] Executing BadRequestObjectResult, writing value of type '<>f__AnonymousType1`2[[System.Boolean, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.Dictionary`2[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-10 08:41:01.787 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.SubmitForm (DynamicFormAPI) in 11.2389ms
+2026-12-10 08:41:01.790 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitForm (DynamicFormAPI)'
+2026-12-10 08:41:01.793 +05:30 [INF] HTTP POST /api/forms/employee-onboarding/submissions responded 400 in 24.5770 ms
+2026-12-10 08:41:01.795 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions - 400 null application/json; charset=utf-8 32.6497ms
+2026-12-10 08:41:31.038 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - null null
+2026-12-10 08:41:31.048 +05:30 [INF] CORS policy execution successful.
+2026-12-10 08:41:31.049 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 08:41:31.051 +05:30 [INF] Route matched with {action = "GetForm", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetForm(System.String) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 08:41:31.053 +05:30 [INF] GetForm started for FormId: employee-onboarding
+2026-12-10 08:41:31.054 +05:30 [INF] Form retrieved successfully. FormId: employee-onboarding
+2026-12-10 08:41:31.056 +05:30 [INF] Executing OkObjectResult, writing value of type 'DynamicFormAPI.Models.FormDefinition'.
+2026-12-10 08:41:31.058 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI) in 4.9219ms
+2026-12-10 08:41:31.060 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 08:41:31.061 +05:30 [INF] HTTP GET /api/forms/employee-onboarding responded 200 in 13.0228 ms
+2026-12-10 08:41:31.064 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - 200 null application/json; charset=utf-8 26.2137ms
+2026-12-10 08:43:47.148 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions/upload - multipart/form-data; boundary=----WebKitFormBoundaryUgcX1TN4tA8Hl9bt 2943136
+2026-12-10 08:43:47.153 +05:30 [INF] CORS policy execution successful.
+2026-12-10 08:43:47.154 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitFormWithFiles (DynamicFormAPI)'
+2026-12-10 08:43:47.157 +05:30 [INF] Route matched with {action = "SubmitFormWithFiles", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SubmitFormWithFiles(System.String, DynamicFormAPI.DTOs.SubmissionFormData) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 08:43:47.226 +05:30 [INF] File submission started. FormId: employee-onboarding
+2026-12-10 08:43:47.228 +05:30 [INF] Files received for submission. FormId: employee-onboarding, FileCount: 2
+2026-12-10 08:43:47.229 +05:30 [INF] Starting file submission processing. FormId: employee-onboarding
+2026-12-10 08:43:47.231 +05:30 [INF] Received 2 uploaded files. FormId: employee-onboarding
+2026-12-10 08:43:47.235 +05:30 [INF] File saved successfully. FieldName: profilePhoto, FormId: employee-onboarding
+2026-12-10 08:43:47.245 +05:30 [INF] File saved successfully. FieldName: introVideo, FormId: employee-onboarding
+2026-12-10 08:43:47.247 +05:30 [INF] Starting database insert. SubmissionId: "ae935b5c-91e0-427d-ba31-0ea21dd2ae15"
+2026-12-10 08:43:47.257 +05:30 [INF] Database connection opened for insert. SubmissionId: "ae935b5c-91e0-427d-ba31-0ea21dd2ae15"
+2026-12-10 08:43:47.265 +05:30 [INF] Database insert completed successfully. SubmissionId: "ae935b5c-91e0-427d-ba31-0ea21dd2ae15"
+2026-12-10 08:43:47.266 +05:30 [INF] File submission saved successfully. SubmissionId: "ae935b5c-91e0-427d-ba31-0ea21dd2ae15"
+2026-12-10 08:43:47.268 +05:30 [INF] Creating audit event. Action: FormSubmittedWithFiles, EntityType: Submission
+2026-12-10 08:43:47.272 +05:30 [INF] Audit record saved. AuditId: "adcba5db-bce3-4b90-9bf2-4bb5d31af192", Action: FormSubmittedWithFiles
+2026-12-10 08:43:47.274 +05:30 [INF] File submission completed successfully. FormId: employee-onboarding, SubmissionId: "ae935b5c-91e0-427d-ba31-0ea21dd2ae15"
+2026-12-10 08:43:47.276 +05:30 [INF] Executing ObjectResult, writing value of type 'DynamicFormAPI.DTOs.SubmissionResponseDto'.
+2026-12-10 08:43:47.278 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.SubmitFormWithFiles (DynamicFormAPI) in 118.6164ms
+2026-12-10 08:43:47.280 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitFormWithFiles (DynamicFormAPI)'
+2026-12-10 08:43:47.282 +05:30 [INF] HTTP POST /api/forms/employee-onboarding/submissions/upload responded 201 in 129.1161 ms
+2026-12-10 08:43:47.286 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions/upload - 201 null application/json; charset=utf-8 138.563ms
+2026-12-10 08:51:07.931 +05:30 [INF] Dynamic Form API application started.
+2026-12-10 08:51:08.213 +05:30 [INF] Now listening on: https://localhost:7054
+2026-12-10 08:51:08.217 +05:30 [INF] Now listening on: http://localhost:5024
+2026-12-10 08:51:08.341 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-10 08:51:08.343 +05:30 [INF] Hosting environment: Development
+2026-12-10 08:51:08.344 +05:30 [INF] Content root path: C:\Users\Lenovo\Desktop\TechMahindraAssessment\DynamicFormAPI
+2026-12-10 08:51:14.677 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - null null
+2026-12-10 08:51:14.740 +05:30 [INF] CORS policy execution successful.
+2026-12-10 08:51:14.745 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 08:51:14.777 +05:30 [INF] Route matched with {action = "GetForm", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetForm(System.String) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 08:51:14.805 +05:30 [INF] GetForm started for FormId: employee-onboarding
+2026-12-10 08:51:14.807 +05:30 [INF] Form retrieved successfully. FormId: employee-onboarding
+2026-12-10 08:51:14.816 +05:30 [INF] Executing OkObjectResult, writing value of type 'DynamicFormAPI.Models.FormDefinition'.
+2026-12-10 08:51:14.855 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI) in 70.2142ms
+2026-12-10 08:51:14.858 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.GetForm (DynamicFormAPI)'
+2026-12-10 08:51:14.863 +05:30 [INF] HTTP GET /api/forms/employee-onboarding responded 200 in 139.0875 ms
+2026-12-10 08:51:14.870 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5024/api/forms/employee-onboarding - 200 null application/json; charset=utf-8 210.9352ms
+2026-12-10 08:51:36.815 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions - application/json 146
+2026-12-10 08:51:36.823 +05:30 [INF] CORS policy execution failed.
+2026-12-10 08:51:36.824 +05:30 [INF] Request origin http://localhost:5024 does not have permission to access the resource.
+2026-12-10 08:51:36.826 +05:30 [INF] Executing endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitForm (DynamicFormAPI)'
+2026-12-10 08:51:36.838 +05:30 [INF] Route matched with {action = "SubmitForm", controller = "Forms"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] SubmitForm(System.String, DynamicFormAPI.DTOs.CreateSubmissionRequest) on controller DynamicFormAPI.Controllers.FormsController (DynamicFormAPI).
+2026-12-10 08:51:36.900 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-12-10 08:51:36.932 +05:30 [INF] Executed action DynamicFormAPI.Controllers.FormsController.SubmitForm (DynamicFormAPI) in 91.0617ms
+2026-12-10 08:51:36.934 +05:30 [INF] Executed endpoint 'DynamicFormAPI.Controllers.FormsController.SubmitForm (DynamicFormAPI)'
+2026-12-10 08:51:36.937 +05:30 [INF] HTTP POST /api/forms/employee-onboarding/submissions responded 400 in 115.6254 ms
+2026-12-10 08:51:36.941 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5024/api/forms/employee-onboarding/submissions - 400 null application/problem+json; charset=utf-8 126.0264ms

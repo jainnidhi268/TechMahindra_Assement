@@ -1,0 +1,236 @@
+
+<div class="page-container">
+
+  <!-- Loading -->
+  <div *ngIf="loading" class="status-card">
+    <div class="loader"></div>
+    <p>Loading form, please wait...</p>
+  </div>
+
+  <!-- General Error -->
+  <div *ngIf="errorMessage" class="alert alert-error">
+    {{ errorMessage }}
+  </div>
+
+  <div *ngIf="formDefinition && !loading" class="form-wrapper">
+
+
+    <!-- BRAND HEADER -->
+    <div class="brand-header">
+      <div class="brand">
+        <div class="brand-logo">DF</div>
+        <div class="brand-text">
+          <strong>Dynamic Forms</strong>
+          <span>Employee Management Portal</span>
+        </div>
+      </div>
+
+      <div class="secure-badge">
+        <span class="secure-dot"></span>
+        Secure Portal
+      </div>
+    </div>
+
+    <!-- Header -->
+    <div class="page-header">
+      <span class="eyebrow">EMPLOYEE PORTAL</span>
+      <h1>{{ formDefinition.title }}</h1>
+      <p>{{ formDefinition.description }}</p>
+    </div>
+
+    <!-- Main Form Card -->
+    <div class="form-card">
+
+      <div *ngIf="!isSubmitted">
+
+        <div class="form-card-header">
+          <h2>Personal Information</h2>
+          <p>Please complete all required fields.</p>
+          <span class="required-note">* Required fields</span>
+        </div>
+
+        <form [formGroup]="formGroup" (ngSubmit)="onSubmit()">
+
+          <div *ngFor="let field of formDefinition.fields"
+               class="form-field">
+
+            <label class="field-label">
+              {{ field.label }}
+              <span *ngIf="field.required" class="required-star">*</span>
+            </label>
+
+            <!-- TEXT INPUT -->
+            <div *ngIf="field.type === 'text'">
+              <input class="form-control"
+                     type="text"
+                     [formControlName]="field.name"
+                     [placeholder]="field.placeholder || 'Enter ' + field.label"
+                     (input)="clearBackendError(field.name)" />
+            </div>
+
+            <!-- DROPDOWN -->
+            <div *ngIf="field.type === 'dropdown'">
+              <select class="form-control"
+                      [formControlName]="field.name"
+                      [multiple]="field.multiple"
+                      (change)="clearBackendError(field.name)">
+
+                <option *ngIf="!field.multiple" value="">
+                  Select {{ field.label }}
+                </option>
+
+                <option *ngFor="let option of field.options"
+                        [value]="option.value">
+                  {{ option.label }}
+                </option>
+
+              </select>
+
+              <small *ngIf="field.multiple && field.maxSelections"
+                     class="field-hint">
+                Select up to {{ field.maxSelections }} options.
+                (Use Ctrl + click to select multiple options.)
+              </small>
+            </div>
+
+            <!-- RADIO BUTTONS -->
+            <div *ngIf="field.type === 'radio'" class="choice-group">
+              <label *ngFor="let option of field.options"
+                     class="choice-item">
+                <input type="radio"
+                       [value]="option.value"
+                       [formControlName]="field.name"
+                       (change)="clearBackendError(field.name)" />
+                <span>{{ option.label }}</span>
+              </label>
+            </div>
+
+            <!-- CHECKBOX -->
+            <div *ngIf="field.type === 'checkbox'" class="choice-item">
+              <input type="checkbox"
+                     [formControlName]="field.name"
+                     (change)="clearBackendError(field.name)" />
+              <span>I confirm the information provided.</span>
+            </div>
+
+            <!-- FILE UPLOAD -->
+            <div *ngIf="field.type === 'file'">
+              <input class="form-control file-control"
+                     type="file"
+                     [accept]="field.acceptedFileTypes?.join(',')"
+                     (change)="onFileSelected($event, field)" />
+            </div>
+
+            <!-- VIDEO UPLOAD -->
+            <!-- VIDEO UPLOAD -->
+            <div *ngIf="field.type === 'video'">
+              <input class="form-control file-control"
+                     type="file"
+                     [accept]="field.acceptedFileTypes?.join(',')"
+                     (change)="onFileSelected($event, field)" />
+            </div>
+
+
+            <!-- File Error -->
+            <div *ngIf="fileErrors[field.name]" class="error-message">
+              {{ fileErrors[field.name] }}
+            </div>
+
+            <!-- Unsupported Field Type -->
+            <div *ngIf="!['text', 'dropdown', 'radio', 'checkbox', 'file', 'video'].includes(field.type)">
+              <p class="error-message">
+                Unsupported field type: {{ field.type }}
+              </p>
+            </div>
+
+            <!-- Validation Errors -->
+            <div *ngIf="formGroup.get(field.name)?.touched &&
+                        formGroup.get(field.name)?.invalid"
+                 class="error-message">
+
+              <span *ngIf="formGroup.get(field.name)?.hasError('required')">
+                {{ field.label }} is required.
+              </span>
+
+              <span *ngIf="formGroup.get(field.name)?.hasError('minlength')">
+                Minimum {{ field.minLength }} characters required.
+              </span>
+
+              <span *ngIf="field.multiple &&
+                           formGroup.get(field.name)?.hasError('maxlength')">
+                Select no more than {{ field.maxSelections }} options.
+              </span>
+
+              <span *ngIf="!field.multiple &&
+                           formGroup.get(field.name)?.hasError('maxlength')">
+                Maximum {{ field.maxLength }} characters allowed.
+              </span>
+
+              <span *ngIf="formGroup.get(field.name)?.hasError('pattern')">
+                Please enter a valid {{ field.label }}.
+              </span>
+
+            </div>
+
+            <!-- Backend Errors -->
+            <div *ngIf="backendErrors[field.name]" class="error-message">
+              <div *ngFor="let error of backendErrors[field.name]">
+                {{ error }}
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Submission Messages -->
+          <div *ngIf="submissionMessage" class="alert alert-success">
+            {{ submissionMessage }}
+          </div>
+
+          <div *ngIf="submissionError" class="alert alert-error">
+            {{ submissionError }}
+          </div>
+
+          <!-- Submit -->
+          <div class="form-actions">
+            <button type="submit"
+                    class="primary-button"
+                    [disabled]="isSubmitting">
+              {{ isSubmitting ? 'Submitting...' : 'Submit Application' }}
+            </button>
+          </div>
+
+        </form>
+      </div>
+
+      <!-- Success Screen -->
+      <div *ngIf="isSubmitted" class="success-screen">
+
+        <div class="success-icon">✓</div>
+
+        <h2>Submission Successful!</h2>
+
+        <p>Your response has been saved successfully.</p>
+
+        <div class="submission-details">
+          <span>Submission Reference</span>
+          <strong>{{ submissionId }}</strong>
+        </div>
+
+        <p class="success-message">{{ submissionMessage }}</p>
+
+        <button type="button"
+                class="primary-button"
+                (click)="submitAnotherResponse()">
+          Submit Another Response
+        </button>
+
+      </div>
+
+    </div>
+
+    <div class="page-footer">
+      Employee Portal | Secure Form Submission
+    </div>
+
+  </div>
+</div>

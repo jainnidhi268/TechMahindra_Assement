@@ -1,0 +1,165 @@
+2026-12-10 06:49:45.986 +05:30 [WRN] Form not found. FormId: employee-onboardin12
+2026-12-10 06:53:31.241 +05:30 [WRN] Form not found. FormId: onboradinf23
+2026-12-10 07:33:24.093 +05:30 [ERR] Failed to save audit record. AuditId: "636d858b-4be6-48d6-b924-c1b44e66ec1a"
+Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid object name 'AuditLogs'.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.Connection.SqlConnectionInternal.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.Parser.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.Parser.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteNonQuery(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteNonQueryInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteNonQueryAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteNonQueryAsync>b__260_1(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at DynamicFormAPI.Repositories.AuditRepository.SaveAsync(AuditLog auditLog) in C:\Users\Lenovo\Desktop\TechMahindraAssessment\DynamicFormAPI\Repositories\AuditRepository.cs:line 84
+   at DynamicFormAPI.Repositories.AuditRepository.SaveAsync(AuditLog auditLog) in C:\Users\Lenovo\Desktop\TechMahindraAssessment\DynamicFormAPI\Repositories\AuditRepository.cs:line 86
+   at DynamicFormAPI.Repositories.AuditRepository.SaveAsync(AuditLog auditLog) in C:\Users\Lenovo\Desktop\TechMahindraAssessment\DynamicFormAPI\Repositories\AuditRepository.cs:line 86
+ClientConnectionId:a63391ab-32d1-478c-9437-f81347bc641c
+Error Number:208,State:1,Class:16
+2026-12-10 07:33:24.329 +05:30 [ERR] Audit logging failed. Action: FormSubmitted, EntityId: d8903b03-145c-4b4d-be61-6884a22e3cab
+Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid object name 'AuditLogs'.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.Connection.SqlConnectionInternal.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.Parser.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.Parser.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteNonQuery(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteNonQueryInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteNonQueryAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteNonQueryAsync>b__260_1(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at DynamicFormAPI.Repositories.AuditRepository.SaveAsync(AuditLog auditLog) in C:\Users\Lenovo\Desktop\TechMahindraAssessment\DynamicFormAPI\Repositories\AuditRepository.cs:line 84
+   at DynamicFormAPI.Repositories.AuditRepository.SaveAsync(AuditLog auditLog) in C:\Users\Lenovo\Desktop\TechMahindraAssessment\DynamicFormAPI\Repositories\AuditRepository.cs:line 86
+   at DynamicFormAPI.Repositories.AuditRepository.SaveAsync(AuditLog auditLog) in C:\Users\Lenovo\Desktop\TechMahindraAssessment\DynamicFormAPI\Repositories\AuditRepository.cs:line 86
+   at DynamicFormAPI.Services.AuditService.LogAsync(String action, String entityType, String entityId, String description) in C:\Users\Lenovo\Desktop\TechMahindraAssessment\DynamicFormAPI\Services\AuditService.cs:line 41
+   at DynamicFormAPI.Services.SubmissionService.LogAuditSafelyAsync(String action, String entityType, String entityId, String description) in C:\Users\Lenovo\Desktop\TechMahindraAssessment\DynamicFormAPI\Services\SubmissionService.cs:line 308
+ClientConnectionId:a63391ab-32d1-478c-9437-f81347bc641c
+Error Number:208,State:1,Class:16
+2026-12-10 07:34:41.809 +05:30 [ERR] Failed to save audit record. AuditId: "90c1afa1-3163-4b86-9b77-77e67eebb25e"
+Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid object name 'AuditLogs'.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.Connection.SqlConnectionInternal.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.Parser.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.Parser.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteNonQuery(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteNonQueryInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteNonQueryAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteNonQueryAsync>b__260_1(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at DynamicFormAPI.Repositories.AuditRepository.SaveAsync(AuditLog auditLog) in C:\Users\Lenovo\Desktop\TechMahindraAssessment\DynamicFormAPI\Repositories\AuditRepository.cs:line 84
+   at DynamicFormAPI.Repositories.AuditRepository.SaveAsync(AuditLog auditLog) in C:\Users\Lenovo\Desktop\TechMahindraAssessment\DynamicFormAPI\Repositories\AuditRepository.cs:line 86
+   at DynamicFormAPI.Repositories.AuditRepository.SaveAsync(AuditLog auditLog) in C:\Users\Lenovo\Desktop\TechMahindraAssessment\DynamicFormAPI\Repositories\AuditRepository.cs:line 86
+ClientConnectionId:a63391ab-32d1-478c-9437-f81347bc641c
+Error Number:208,State:1,Class:16
+2026-12-10 07:34:41.946 +05:30 [ERR] Audit logging failed. Action: FormSubmitted, EntityId: 8d0fa81d-d7f9-42c4-9bd3-16b0a45c4479
+Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid object name 'AuditLogs'.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.Connection.SqlConnectionInternal.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.Parser.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.Parser.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteNonQuery(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteNonQueryInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteNonQueryAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteNonQueryAsync>b__260_1(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at DynamicFormAPI.Repositories.AuditRepository.SaveAsync(AuditLog auditLog) in C:\Users\Lenovo\Desktop\TechMahindraAssessment\DynamicFormAPI\Repositories\AuditRepository.cs:line 84
+   at DynamicFormAPI.Repositories.AuditRepository.SaveAsync(AuditLog auditLog) in C:\Users\Lenovo\Desktop\TechMahindraAssessment\DynamicFormAPI\Repositories\AuditRepository.cs:line 86
+   at DynamicFormAPI.Repositories.AuditRepository.SaveAsync(AuditLog auditLog) in C:\Users\Lenovo\Desktop\TechMahindraAssessment\DynamicFormAPI\Repositories\AuditRepository.cs:line 86
+   at DynamicFormAPI.Services.AuditService.LogAsync(String action, String entityType, String entityId, String description) in C:\Users\Lenovo\Desktop\TechMahindraAssessment\DynamicFormAPI\Services\AuditService.cs:line 41
+   at DynamicFormAPI.Services.SubmissionService.LogAuditSafelyAsync(String action, String entityType, String entityId, String description) in C:\Users\Lenovo\Desktop\TechMahindraAssessment\DynamicFormAPI\Services\SubmissionService.cs:line 308
+ClientConnectionId:a63391ab-32d1-478c-9437-f81347bc641c
+Error Number:208,State:1,Class:16
+2026-12-10 07:35:47.596 +05:30 [ERR] Failed to save audit record. AuditId: "39cbdbc0-e19a-472f-9a7b-e61872e523a5"
+Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid object name 'AuditLogs'.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.Connection.SqlConnectionInternal.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.Parser.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.Parser.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteNonQuery(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteNonQueryInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteNonQueryAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteNonQueryAsync>b__260_1(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at DynamicFormAPI.Repositories.AuditRepository.SaveAsync(AuditLog auditLog) in C:\Users\Lenovo\Desktop\TechMahindraAssessment\DynamicFormAPI\Repositories\AuditRepository.cs:line 84
+   at DynamicFormAPI.Repositories.AuditRepository.SaveAsync(AuditLog auditLog) in C:\Users\Lenovo\Desktop\TechMahindraAssessment\DynamicFormAPI\Repositories\AuditRepository.cs:line 86
+   at DynamicFormAPI.Repositories.AuditRepository.SaveAsync(AuditLog auditLog) in C:\Users\Lenovo\Desktop\TechMahindraAssessment\DynamicFormAPI\Repositories\AuditRepository.cs:line 86
+ClientConnectionId:a63391ab-32d1-478c-9437-f81347bc641c
+Error Number:208,State:1,Class:16
+2026-12-10 07:36:27.320 +05:30 [ERR] Audit logging failed. Action: FormSubmitted, EntityId: 3b6ec031-767e-4e16-bfe3-a71b344a558f
+Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid object name 'AuditLogs'.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.Connection.SqlConnectionInternal.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.Parser.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.Parser.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteNonQuery(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteNonQueryInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteNonQueryAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteNonQueryAsync>b__260_1(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at DynamicFormAPI.Repositories.AuditRepository.SaveAsync(AuditLog auditLog) in C:\Users\Lenovo\Desktop\TechMahindraAssessment\DynamicFormAPI\Repositories\AuditRepository.cs:line 84
+   at DynamicFormAPI.Repositories.AuditRepository.SaveAsync(AuditLog auditLog) in C:\Users\Lenovo\Desktop\TechMahindraAssessment\DynamicFormAPI\Repositories\AuditRepository.cs:line 86
+   at DynamicFormAPI.Repositories.AuditRepository.SaveAsync(AuditLog auditLog) in C:\Users\Lenovo\Desktop\TechMahindraAssessment\DynamicFormAPI\Repositories\AuditRepository.cs:line 86
+   at DynamicFormAPI.Services.AuditService.LogAsync(String action, String entityType, String entityId, String description) in C:\Users\Lenovo\Desktop\TechMahindraAssessment\DynamicFormAPI\Services\AuditService.cs:line 41
+   at DynamicFormAPI.Services.SubmissionService.LogAuditSafelyAsync(String action, String entityType, String entityId, String description) in C:\Users\Lenovo\Desktop\TechMahindraAssessment\DynamicFormAPI\Services\SubmissionService.cs:line 308
+ClientConnectionId:a63391ab-32d1-478c-9437-f81347bc641c
+Error Number:208,State:1,Class:16
+2026-12-10 07:39:44.970 +05:30 [ERR] Failed to save audit record. AuditId: "5fe4bc5b-8526-4deb-9fde-0b05a5a3f0fa"
+Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid object name 'AuditLogs'.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.Connection.SqlConnectionInternal.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.Parser.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.Parser.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteNonQuery(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteNonQueryInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteNonQueryAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteNonQueryAsync>b__260_1(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at DynamicFormAPI.Repositories.AuditRepository.SaveAsync(AuditLog auditLog) in C:\Users\Lenovo\Desktop\TechMahindraAssessment\DynamicFormAPI\Repositories\AuditRepository.cs:line 84
+   at DynamicFormAPI.Repositories.AuditRepository.SaveAsync(AuditLog auditLog) in C:\Users\Lenovo\Desktop\TechMahindraAssessment\DynamicFormAPI\Repositories\AuditRepository.cs:line 86
+   at DynamicFormAPI.Repositories.AuditRepository.SaveAsync(AuditLog auditLog) in C:\Users\Lenovo\Desktop\TechMahindraAssessment\DynamicFormAPI\Repositories\AuditRepository.cs:line 86
+ClientConnectionId:a63391ab-32d1-478c-9437-f81347bc641c
+Error Number:208,State:1,Class:16
+2026-12-10 07:39:45.193 +05:30 [ERR] Audit logging failed. Action: FormSubmitted, EntityId: 800db704-6fb3-4fb1-b35f-8564ac2e3c83
+Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid object name 'AuditLogs'.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.Connection.SqlConnectionInternal.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.Parser.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.Parser.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteNonQuery(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteNonQueryInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteNonQueryAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteNonQueryAsync>b__260_1(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at DynamicFormAPI.Repositories.AuditRepository.SaveAsync(AuditLog auditLog) in C:\Users\Lenovo\Desktop\TechMahindraAssessment\DynamicFormAPI\Repositories\AuditRepository.cs:line 84
+   at DynamicFormAPI.Repositories.AuditRepository.SaveAsync(AuditLog auditLog) in C:\Users\Lenovo\Desktop\TechMahindraAssessment\DynamicFormAPI\Repositories\AuditRepository.cs:line 86
+   at DynamicFormAPI.Repositories.AuditRepository.SaveAsync(AuditLog auditLog) in C:\Users\Lenovo\Desktop\TechMahindraAssessment\DynamicFormAPI\Repositories\AuditRepository.cs:line 86
+   at DynamicFormAPI.Services.AuditService.LogAsync(String action, String entityType, String entityId, String description) in C:\Users\Lenovo\Desktop\TechMahindraAssessment\DynamicFormAPI\Services\AuditService.cs:line 41
+   at DynamicFormAPI.Services.SubmissionService.LogAuditSafelyAsync(String action, String entityType, String entityId, String description) in C:\Users\Lenovo\Desktop\TechMahindraAssessment\DynamicFormAPI\Services\SubmissionService.cs:line 308
+ClientConnectionId:a63391ab-32d1-478c-9437-f81347bc641c
+Error Number:208,State:1,Class:16
+2026-12-10 07:58:58.518 +05:30 [WRN] No database record found. SubmissionId: "00000000-0000-0000-0000-000000000000"
+2026-12-10 07:58:58.528 +05:30 [WRN] Submission not found. SubmissionId: "00000000-0000-0000-0000-000000000000"
+2026-12-10 07:58:58.530 +05:30 [WRN] Submission not found. SubmissionId: "00000000-0000-0000-0000-000000000000"
